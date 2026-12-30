@@ -10,10 +10,13 @@ Bu paket, **SporTakip** web uygulamasını GitHub Pages ile ücretsiz yayınlama
 - `activities.json`: 12 federasyondan 58 doğrulanmış gerçek 2027 faaliyeti.
 - `changes.json`: `sportakip_scraper.py` tarafından her otomatik veya elle başlatılan tarama sonrasında güncellenen duyuru ve PDF değişiklikleri.
 - `sportakip_scraper.py`: 63 federasyon için 70 hedef tanımı içerir; TBF'nin 2 hedefi ile Kick Boks'un 403 engeli nedeniyle 1 hedef manuel takiptedir. Diğer hedeflerde `robots.txt` kontrolü, 30 saniye zaman aşımı ve 1 tekrar deneme uygulanır.
-- `requirements.txt`: Gerekli Python paketleri (`requests`, `beautifulsoup4`).
-- `.github/workflows/daily-check.yml`: Her ayın 1'i ve 16'sında Türkiye saati 08:30'da (UTC 05:30) otomatik kontrol çalıştıran GitHub Actions ayarı. Elle başlatma da açıktır.
+- `sportakip_pr_updater.py`: Yeni duyuru ve PDF bağlantılarından 2027+ tarihli faaliyetleri aday olarak çıkarır; `activities.json` değişikliklerini yalnızca inceleme için PR'a hazırlar.
+- `requirements.txt`: Gerekli Python paketleri (`requests`, `beautifulsoup4`, `pypdf`).
+- `.github/workflows/daily-check.yml`: Her ayın 1'i ve 16'sında Türkiye saati 08:30'da (UTC 05:30) otomatik kontrol çalıştırır. Etkinlik önerisi için isteğe bağlı PR akışı da içerir.
 
 ## Güncelleme (Mevcut Depo İçin)
 1. Paket güncellemelerini mevcut `umitsivri/sportakip` deposuna aktarırken yalnızca değişen dosyaları güncelleyin. TİESF ve TOSSFED için düzeltilmiş bağlantıları içeren `federations.json` dosyasını eski paket sürümüyle ezmeyin.
 2. Zamanlamalı kontrol **Actions → SporTakip 15 Gunluk Kontrol** altında görünür; aynı bölümden **Run workflow** ile elle başlatılabilir.
 3. Telegram bildirimi için **Settings → Secrets and variables → Actions** altına `TELEGRAM_BOT_TOKEN` ve `TELEGRAM_CHAT_ID` ekleyin.
+4. Yarı otomatik faaliyet önerilerini açmak için **Settings → Secrets and variables → Actions** altında `GEMINI_API_KEY` secret'ını tanımlayın. Anahtar yoksa PR adımı atlanır; anahtar varsa çıkarılan faaliyetler ana dala yazılmadan PR'da incelenmek üzere sunulur. PR'ı birleştirmeden önce etkinliği resmi kaynakta doğrulayın.
+5. PR oluşturma izni için **Settings → Actions → General → Workflow permissions** bölümünde GitHub Actions'ın Pull Request oluşturmasına izin verin.
