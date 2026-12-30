@@ -2047,7 +2047,8 @@
                 dt.toLocaleString('tr-TR', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
             }
           }
-          if (payload && Array.isArray(payload.newChanges) && payload.newChanges.length > 0) {
+          if (payload && Array.isArray(payload.newChanges)) {
+            loadedLiveChanges = true;
             CHANGE_ALERTS = payload.newChanges.slice(0, 12).map((ch, idx) => ({
               id: `live_${idx}`,
               fedId: ch.fedId || 'atletizm',
@@ -2056,7 +2057,6 @@
               text: ch.title || 'Yeni bağlantı tespit edildi.',
               detailUrl: ch.detailUrl || ''
             }));
-            loadedLiveChanges = true;
           }
         }
       } catch (e) {
