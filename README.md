@@ -3,7 +3,7 @@
 Bu paket, **SporTakip** web uygulamasını GitHub Pages ile ücretsiz yayınlamak ve `sportakip_scraper.py` betiğini GitHub Actions ile günde 1 kez otomatik çalıştırmak için hazırlanmıştır.
 
 ## Paket İçeriği
-- `index.html`: 63 tanımlı federasyon (8 kategori filtresi + 18 özel logosuz branş görseli), giriş bilgilendirme penceresi, hazır Google ulaşım/otel aramaları, Google Takvim / `.ics`, WhatsApp/Telegram paylaşımı, yanıp sönen eski faaliyetler butonu ve canlı JSON okuma.
+- `index.html`: 63 tanımlı federasyon (8 kategori filtresi + 63 federasyon kartı görseli), giriş bilgilendirme penceresi, hazır Google ulaşım/otel aramaları, Google Takvim / `.ics`, WhatsApp/Telegram paylaşımı, yanıp sönen eski faaliyetler butonu ve canlı JSON okuma.
 - `federations.json`: 63 federasyonun kategori ve resmi URL listesi (temiz JSON dökümü).
 - `activities.json`: Yıllık faaliyet takvimi başlangıç verileri.
 - `changes.json`: `sportakip_scraper.py` tarafından günlük güncellenen son duyuru ve PDF değişiklikleri.
