@@ -92,8 +92,8 @@ TARGETS = [
     # Para / Engelli Sporlar
     {"id": "tbesf", "short": "TBESF", "name": "Türkiye Bedensel Engelliler Spor Federasyonu", "kind": "program", "url": "https://www.tbesf.org.tr/"},
     {"id": "gesf", "short": "GESF", "name": "Türkiye Görme Engelliler Spor Federasyonu", "kind": "program", "url": "https://www.gesf.org.tr/"},
-    {"id": "tiesf", "short": "TİESF", "name": "Türkiye İşitme Engelliler Spor Federasyonu", "kind": "program", "url": "https://www.sessizler.org.tr/"},
-    {"id": "tossfed", "short": "TOSSFED", "name": "Türkiye Özel Sporcular Spor Federasyonu", "kind": "program", "url": "https://www.tossfed.org.tr/"},
+    {"id": "tiesf", "short": "TİESF", "name": "Türkiye İşitme Engelliler Spor Federasyonu", "kind": "program", "url": "https://tiesf.org.tr/"},
+    {"id": "tossfed", "short": "TOSSFED", "name": "Türkiye Özel Sporcular Spor Federasyonu", "kind": "program", "url": "https://tossfed.gov.tr/"},
     # Su & Doğa (ek)
     {"id": "dagcilik", "short": "TDF", "name": "Türkiye Dağcılık Federasyonu", "kind": "program", "url": "https://tdf.tr/"},
     {"id": "oryantiring", "short": "TOF*", "name": "Türkiye Oryantiring Federasyonu", "kind": "program", "url": "https://www.oryantiring.org.tr/"},
