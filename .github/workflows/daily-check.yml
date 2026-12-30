@@ -1,0 +1,35 @@
+name: SporTakip Gunluk Kontrol
+
+on:
+  schedule:
+    - cron: "30 5 * * *" # Her sabah Turkiye saati 08:30 (UTC 05:30)
+  workflow_dispatch: # Istediginiz an elle de calistirabilirsiniz
+
+permissions:
+  contents: write
+
+jobs:
+  check-federations:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - run: pip install -r requirements.txt
+
+      - name: Federasyonlari kontrol et
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python sportakip_scraper.py
+
+      - name: Guncel state.json ve changes.json kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add state.json changes.json
+          git diff --staged --quiet || git commit -m "chore: gunluk faaliyet kontrolu"
+          git push
