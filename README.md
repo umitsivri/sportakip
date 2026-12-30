@@ -7,9 +7,9 @@ Bu paket, **SporTakip** web uygulamasını GitHub Pages ile ücretsiz yayınlama
 - `manifest.json` ve `assets/icon-192.png` / `assets/icon-512.png`: Telefonda ana ekrana ekleme için PWA yapılandırması ve uygulama ikonları.
 - `assets/img/`: 63 federasyon için optimize edilmiş JPG görseller.
 - `federations.json`: 63 federasyonun kategori ve resmi URL listesi (temiz JSON dökümü).
-- `activities.json`: 12 federasyondan 58 doğrulanmış gerçek 2027 faaliyeti.
+- `activities.json`: 12 federasyondan 64 doğrulanmış gerçek 2027 faaliyeti; U15 ve U18 Okçuluk Ligi kayıtları resmî fikstür ve talimatlarla karşılaştırılmıştır.
 - `changes.json`: `sportakip_scraper.py` tarafından her otomatik veya elle başlatılan tarama sonrasında güncellenen duyuru ve PDF değişiklikleri.
-- `sportakip_scraper.py`: 63 federasyon için 70 hedef tanımı içerir; TBF'nin 2 hedefi ile Kick Boks'un 403 engeli nedeniyle 1 hedef manuel takiptedir. Diğer hedeflerde `robots.txt` kontrolü, 30 saniye zaman aşımı ve 1 tekrar deneme uygulanır.
+- `sportakip_scraper.py`: 63 federasyon için 72 hedef tanımı içerir; U15 ve U18 Okçuluk Ligi portalları da izlenir. TBF'nin 2 hedefi ile Kick Boks'un 403 engeli nedeniyle 1 hedef manuel takiptedir. Diğer hedeflerde `robots.txt` kontrolü, 30 saniye zaman aşımı ve 1 tekrar deneme uygulanır.
 - `sportakip_pr_updater.py`: Yeni duyuru ve PDF bağlantılarından 2027+ tarihli faaliyetleri aday olarak çıkarır; `activities.json` değişikliklerini yalnızca inceleme için PR'a hazırlar.
 - `requirements.txt`: Gerekli Python paketleri (`requests`, `beautifulsoup4`, `pypdf`).
 - `.github/workflows/daily-check.yml`: Her ayın 1'i ve 16'sında Türkiye saati 08:30'da (UTC 05:30) otomatik kontrol çalıştırır. Etkinlik önerisi için isteğe bağlı PR akışı da içerir.

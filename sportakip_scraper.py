@@ -55,6 +55,8 @@ TARGETS = [
     {"id": "tenis", "short": "TTenF", "name": "Türkiye Tenis Federasyonu", "kind": "egitim", "url": "https://www.ttf.org.tr/tr/duyurular/antrenor-duyurulari"},
     {"id": "bisiklet", "short": "TBF*", "name": "Türkiye Bisiklet Federasyonu", "kind": "program", "url": "https://bisiklet.org.tr/2026-yili-faaliyet-takvimi-yayinlandi/"},
     {"id": "okculuk", "short": "TOF", "name": "Türkiye Okçuluk Federasyonu", "kind": "program", "url": "https://www.okculuk.org.tr/faaliyet-programi/"},
+    {"id": "okculuk", "short": "TOF-U15", "name": "Türkiye U15 Okçuluk Ligi", "kind": "program", "url": "https://lig.okculuk.org.tr/u15/"},
+    {"id": "okculuk", "short": "TOF-U18", "name": "Türkiye U18 Okçuluk Ligi", "kind": "program", "url": "https://lig.okculuk.org.tr/u18/"},
     # Yeni eklenen 6 federasyon
     {"id": "masatenisi", "short": "TMTF", "name": "Türkiye Masa Tenisi Federasyonu", "kind": "program", "url": "https://tmtf.gov.tr/takvim"},
     {"id": "masatenisi", "short": "TMTF", "name": "Türkiye Masa Tenisi Federasyonu", "kind": "duyuru", "url": "https://tmtf.gov.tr/yarismalar/faaliyet-programi"},

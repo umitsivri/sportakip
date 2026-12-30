@@ -1,5 +1,19 @@
 [
   {
+    "id": "lig_u15_01",
+    "fedId": "okculuk",
+    "title": "Türkiye U15 Okçuluk Ligi 2026-2027 Ara Transfer Dönemi",
+    "start": "2027-01-01",
+    "end": "2027-01-31",
+    "city": "Türkiye Geneli",
+    "venue": "TOF Portal / Bölge Merkezleri",
+    "category": "U15 (13-14 Yaş)",
+    "type": "Duyuru",
+    "status": "Yaklaşan",
+    "detailUrl": "https://lig.okculuk.org.tr/u15/",
+    "note": "Resmî U15 lig talimatı: 1–31 Ocak 2027 ara transfer dönemi."
+  },
+  {
     "id": "r01",
     "fedId": "karate",
     "title": "Spor Toto Türkiye Ümit, Genç, U21 Karate Şampiyonası ve Milli Takım Seçmeleri",
@@ -78,6 +92,20 @@
     "status": "Yaklaşan",
     "detailUrl": "https://www.turkiyetaekwondofed.gov.tr/2027-yili-antrenor-ve-hakem-gelisim-vize-telafi-semineri/",
     "note": "Resmi kaynak (turkiyetaekwondofed.gov.tr): 09.00–18.00 çevrim içi vize telafi semineri."
+  },
+  {
+    "id": "lig_u15_02",
+    "fedId": "okculuk",
+    "title": "Türkiye U15 Okçuluk Ligi 5. Hafta Sıralama Atışları",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "city": "Bölge Merkezleri",
+    "venue": "İstanbul, İzmir, Antalya, Ordu, Ankara, Kayseri, Elazığ",
+    "category": "U15 (13-14 Yaş)",
+    "type": "Lig",
+    "status": "Yaklaşan",
+    "detailUrl": "https://lig.okculuk.org.tr/u15/",
+    "note": "Resmî lig talimatı tarihi 9 Ocak olarak doğruluyor; canlı portal fikstüründe 4 merkez listeleniyor. Talimatta 7 bölge merkezi belirtildiğinden merkezlerin tam dağılımını portalda yeniden teyit edin."
   },
   {
     "id": "r04",
@@ -397,6 +425,20 @@
     "note": "Resmi kaynak (tmtf.gov.tr): Halkapınar Spor Salonu."
   },
   {
+    "id": "lig_u15_03",
+    "fedId": "okculuk",
+    "title": "Türkiye U15 Okçuluk Ligi 6. Hafta (Bölge Birincileri)",
+    "start": "2027-01-29",
+    "end": "2027-01-29",
+    "city": "Bölge Merkezleri",
+    "venue": "İstanbul, İzmir, Antalya, Ordu, Ankara, Kayseri, Elazığ",
+    "category": "U15 (13-14 Yaş)",
+    "type": "Lig",
+    "status": "Yaklaşan",
+    "detailUrl": "https://lig.okculuk.org.tr/u15/",
+    "note": "Resmî lig talimatı tarihi 29 Ocak olarak doğruluyor; canlı portal fikstüründe 4 merkez listeleniyor. Talimatta 7 bölge merkezi belirtildiğinden merkezlerin tam dağılımını portalda yeniden teyit edin."
+  },
+  {
     "id": "r26",
     "fedId": "taekwondo",
     "title": "Türkiye Büyükler Taekwondo Şampiyonası (Final)",
@@ -438,6 +480,20 @@
     "note": "Resmi kaynak (tmtf.gov.tr): Altındağ Spor Salonu."
   },
   {
+    "id": "lig_u18_01",
+    "fedId": "okculuk",
+    "title": "Türkiye U18 Okçuluk Ligi 4. Hafta (Bölge Birincileri)",
+    "start": "2027-02-05",
+    "end": "2027-02-05",
+    "city": "Antalya / Elazığ / İzmir / Ankara / Kayseri / Ordu / İstanbul",
+    "venue": "7 Bölge Merkezi",
+    "category": "U18 (15-17 Yaş)",
+    "type": "Lig",
+    "status": "Yaklaşan",
+    "detailUrl": "https://lig.okculuk.org.tr/u18/fikstur/",
+    "note": "Resmî U18 lig talimatı ve canlı portal fikstürü 5 Şubat 2027 tarihini gösteriyor; önceki 4–5 Şubat aralığı talimatla uyuşmadığından tek güne indirildi."
+  },
+  {
     "id": "r27",
     "fedId": "taekwondo",
     "title": "Türkiye Para Taekwondo ve Para Poomsae Şampiyonası",
@@ -462,6 +518,34 @@
     "status": "Yaklaşan",
     "detailUrl": "https://www.turkiyetaekwondofed.gov.tr/faaliyet-takvimi/",
     "note": "Resmi kaynak (turkiyetaekwondofed.gov.tr): Gençler Kyorugi final şampiyonası."
+  },
+  {
+    "id": "lig_u15_04",
+    "fedId": "okculuk",
+    "title": "Türkiye U15 Okçuluk Ligi Türkiye Finali",
+    "start": "2027-02-11",
+    "end": "2027-02-12",
+    "city": "Samsun",
+    "venue": "İlkadım Okçuluk Salonu",
+    "category": "U15 (13-14 Yaş)",
+    "type": "Şampiyona",
+    "status": "Yaklaşan",
+    "detailUrl": "https://lig.okculuk.org.tr/u15/",
+    "note": "Resmî U15 lig talimatında final 11–12 Şubat 2027 olarak veriliyor. Portal ana sayfasındaki tarih aralığı şu an hatalı/ters göründüğünden tarih talimat PDF'sine göre işlendi; güncel duyuruyu kontrol edin."
+  },
+  {
+    "id": "lig_u18_02",
+    "fedId": "okculuk",
+    "title": "Türkiye U18 Okçuluk Ligi Türkiye Finali",
+    "start": "2027-02-13",
+    "end": "2027-02-14",
+    "city": "Samsun",
+    "venue": "İlkadım Okçuluk Salonu",
+    "category": "U18 (15-17 Yaş)",
+    "type": "Şampiyona",
+    "status": "Yaklaşan",
+    "detailUrl": "https://lig.okculuk.org.tr/u18/",
+    "note": "Resmî U18 lig talimatı ve portal final duyurusu 13–14 Şubat 2027 tarihlerini gösteriyor; bu nedenle önceki 12–13 Şubat aralığı düzeltilmiştir."
   },
   {
     "id": "r42",
