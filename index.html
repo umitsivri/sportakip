@@ -727,7 +727,7 @@
     ];
 
     const FED_CATEGORIES = [
-      'Tümü', 'Olimpik & Salon', 'Su & Doğa', 'Kış Sporları', 'Dövüş & Güç', 'Zihin & Yaygın', 'Para Sporlar', 'Diğer'
+      'Tümü', 'Olimpik & Salon', 'Su & Doğa', 'Kış Sporları', 'Dövüş & Güç', 'Geleneksel', 'Zihin & Yaygın', 'Para Sporlar', 'Diğer'
     ];
 
     const FEDERATIONS = [
@@ -785,7 +785,40 @@
       { id: 'tbesf', name: 'Türkiye Bedensel Engelliler Spor Federasyonu', short: 'TBESF', cat: 'Para Sporlar', color: '#0f766e', icon: 'accessibility', url: 'https://www.tbesf.org.tr/' },
       { id: 'gesf', name: 'Türkiye Görme Engelliler Spor Federasyonu', short: 'GESF', cat: 'Para Sporlar', color: '#0369a1', icon: 'eye', url: 'https://www.gesf.org.tr/' },
       { id: 'tiesf', name: 'Türkiye İşitme Engelliler Spor Federasyonu', short: 'TİESF', cat: 'Para Sporlar', color: '#6d28d9', icon: 'ear', url: 'https://www.sessizler.org.tr/' },
-      { id: 'tossfed', name: 'Türkiye Özel Sporcular Spor Federasyonu', short: 'TOSSFED', cat: 'Para Sporlar', color: '#be185d', icon: 'star', url: 'https://www.tossfed.org.tr/' }
+      { id: 'tossfed', name: 'Türkiye Özel Sporcular Spor Federasyonu', short: 'TOSSFED', cat: 'Para Sporlar', color: '#be185d', icon: 'star', url: 'https://www.tossfed.org.tr/' },
+
+      // Su & Doğa (ek)
+      { id: 'dagcilik', name: 'Türkiye Dağcılık Federasyonu', short: 'TDF', cat: 'Su & Doğa', color: '#15803d', icon: 'mountain', url: 'https://tdf.tr/' },
+      { id: 'oryantiring', name: 'Türkiye Oryantiring Federasyonu', short: 'TOF*', cat: 'Su & Doğa', color: '#0d9488', icon: 'compass', url: 'https://www.oryantiring.org.tr/' },
+      { id: 'tssf', name: 'Türkiye Sualtı Sporları Federasyonu', short: 'TSSF', cat: 'Su & Doğa', color: '#0369a1', icon: 'waves', url: 'https://www.tssf.gov.tr/' },
+      { id: 'izcilik', name: 'Türkiye İzcilik Federasyonu', short: 'TİF', cat: 'Su & Doğa', color: '#166534', icon: 'tent', url: 'https://www.tif.org.tr/' },
+      { id: 'havasporlari', name: 'Türkiye Hava Sporları Federasyonu', short: 'THSF', cat: 'Su & Doğa', color: '#0284c7', icon: 'wind', url: 'https://thsf.org.tr/' },
+
+      // Kış Sporları (ek)
+      { id: 'kayak', name: 'Türkiye Kayak Federasyonu', short: 'TKF*', cat: 'Kış Sporları', color: '#0ea5e9', icon: 'snowflake', url: 'https://tkf.org.tr/tr', programUrl: 'https://tkf.org.tr/tr/duyurular' },
+
+      // Dövüş & Güç (ek)
+      { id: 'tvgfbf', name: 'Türkiye Vücut Geliştirme, Fitness ve Bilek Güreşi Federasyonu', short: 'TVGFBF', cat: 'Dövüş & Güç', color: '#b91c1c', icon: 'dumbbell', url: 'https://tvgfbf.gov.tr/', programUrl: 'https://tvgfbf.gov.tr/duyurular' },
+
+      // Geleneksel Sporlar & Halk Oyunları
+      { id: 'atlispor', name: 'Türkiye Geleneksel Atlı Spor Dalları Federasyonu', short: 'TGASDF', cat: 'Geleneksel', color: '#92400e', icon: 'shield', url: 'https://www.tgasdf.gov.tr/' },
+      { id: 'gelenekselgures', name: 'Türkiye Geleneksel Güreşler Federasyonu', short: 'TGGF', cat: 'Geleneksel', color: '#b45309', icon: 'shield-check', url: 'https://tggf.org.tr/' },
+      { id: 'gsdf', name: 'Türkiye Geleneksel Spor Dalları Federasyonu', short: 'GSDF', cat: 'Geleneksel', color: '#a16207', icon: 'award', url: 'https://gsdf.gov.tr/' },
+      { id: 'tgtof', name: 'Türkiye Geleneksel Türk Okçuluk Federasyonu', short: 'TGTOF', cat: 'Geleneksel', color: '#7c2d12', icon: 'target', url: 'https://tgtof.org.tr/' },
+      { id: 'halkoyunlari', name: 'Türkiye Halk Oyunları Federasyonu', short: 'THOF', cat: 'Geleneksel', color: '#c2410c', icon: 'music', url: 'https://www.thof.gov.tr/' },
+
+      // Zihin, Yaygın & Sahne (ek)
+      { id: 'bric', name: 'Türkiye Briç Federasyonu', short: 'TBF***', cat: 'Zihin & Yaygın', color: '#334155', icon: 'layers', url: 'https://tbricfed.org.tr/', programUrl: 'https://tbricfed.org.tr/takvim' },
+      { id: 'espor', name: 'Türkiye Espor Federasyonu', short: 'TESFED', cat: 'Zihin & Yaygın', color: '#6d28d9', icon: 'gamepad-2', url: 'https://tesfed.org.tr/' },
+      { id: 'dans', name: 'Türkiye Dans Sporları Federasyonu', short: 'TDSF', cat: 'Zihin & Yaygın', color: '#db2777', icon: 'sparkles', url: 'https://www.tdsf.org.tr/', programUrl: 'https://www.tdsf.org.tr/faaliyet-takvimi' },
+
+      // Diğer Branşlar & Motor Sporları (ek)
+      { id: 'binicilik', name: 'Türkiye Binicilik Federasyonu', short: 'TBF****', cat: 'Diğer', color: '#78350f', icon: 'award', url: 'https://binicilik.org.tr/' },
+      { id: 'golf', name: 'Türkiye Golf Federasyonu', short: 'TGF*', cat: 'Diğer', color: '#15803d', icon: 'flag', url: 'https://www.tgf.org.tr/' },
+      { id: 'hokey', name: 'Türkiye Hokey Federasyonu', short: 'THF*', cat: 'Diğer', color: '#0f766e', icon: 'trophy', url: 'https://www.turkhokey.gov.tr/' },
+      { id: 'gosbf', name: 'Türkiye Gelişmekte Olan Spor Branşları Federasyonu', short: 'GOSBF', cat: 'Diğer', color: '#475569', icon: 'globe', url: 'https://www.gosbf.org.tr/' },
+      { id: 'motosiklet', name: 'Türkiye Motosiklet Federasyonu', short: 'TMF*', cat: 'Diğer', color: '#dc2626', icon: 'gauge', url: 'https://www.tmf.org.tr/' },
+      { id: 'tosfed', name: 'Türkiye Otomobil Sporları Federasyonu', short: 'TOSFED', cat: 'Diğer', color: '#1e293b', icon: 'car', url: 'http://www.tosfed.org.tr/', programUrl: 'http://www.tosfed.org.tr/yaris-takvimleri/' }
     ];
 
     // Illustrative sample schedule across 2026 & 2027 (Prototype Demo Data)

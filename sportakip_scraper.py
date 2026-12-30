@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-SporTakip — Günlük Faaliyet Programı & Duyuru Kontrol Betiği (42 Federasyon)
+SporTakip — Günlük Faaliyet Programı & Duyuru Kontrol Betiği (63 Federasyon)
 
 Amaç:
 - Spor federasyonlarının faaliyet programı ve kurs/duyuru alt sayfalarını
@@ -35,7 +35,7 @@ DELAY_BETWEEN_SITES_SEC = 3.0
 STATE_FILE = Path("state.json")
 CHANGES_FILE = Path("changes.json")
 
-# İzlenecek federasyon alt sayfaları (42 federasyon)
+# İzlenecek federasyon alt sayfaları (63 federasyon)
 TARGETS = [
     {"id": "atletizm", "short": "TAF", "name": "Türkiye Atletizm Federasyonu", "kind": "program", "url": "https://taf.org.tr/ova_doc/faaliyet-takvimi/"},
     {"id": "yuzme", "short": "TYF", "name": "Türkiye Yüzme Federasyonu", "kind": "program", "url": "https://www.tyf.gov.tr/haber/2025-2026-sezonu-yuzme-faaliyet-takvimi-yayinda.html"},
@@ -94,6 +94,33 @@ TARGETS = [
     {"id": "gesf", "short": "GESF", "name": "Türkiye Görme Engelliler Spor Federasyonu", "kind": "program", "url": "https://www.gesf.org.tr/"},
     {"id": "tiesf", "short": "TİESF", "name": "Türkiye İşitme Engelliler Spor Federasyonu", "kind": "program", "url": "https://www.sessizler.org.tr/"},
     {"id": "tossfed", "short": "TOSSFED", "name": "Türkiye Özel Sporcular Spor Federasyonu", "kind": "program", "url": "https://www.tossfed.org.tr/"},
+    # Su & Doğa (ek)
+    {"id": "dagcilik", "short": "TDF", "name": "Türkiye Dağcılık Federasyonu", "kind": "program", "url": "https://tdf.tr/"},
+    {"id": "oryantiring", "short": "TOF*", "name": "Türkiye Oryantiring Federasyonu", "kind": "program", "url": "https://www.oryantiring.org.tr/"},
+    {"id": "tssf", "short": "TSSF", "name": "Türkiye Sualtı Sporları Federasyonu", "kind": "program", "url": "https://www.tssf.gov.tr/"},
+    {"id": "izcilik", "short": "TİF", "name": "Türkiye İzcilik Federasyonu", "kind": "program", "url": "https://www.tif.org.tr/"},
+    {"id": "havasporlari", "short": "THSF", "name": "Türkiye Hava Sporları Federasyonu", "kind": "program", "url": "https://thsf.org.tr/"},
+    # Kış Sporları (ek)
+    {"id": "kayak", "short": "TKF*", "name": "Türkiye Kayak Federasyonu", "kind": "program", "url": "https://tkf.org.tr/tr/duyurular"},
+    # Dövüş & Güç (ek)
+    {"id": "tvgfbf", "short": "TVGFBF", "name": "Türkiye Vücut Geliştirme, Fitness ve Bilek Güreşi Federasyonu", "kind": "program", "url": "https://tvgfbf.gov.tr/duyurular"},
+    # Geleneksel Sporlar & Halk Oyunları
+    {"id": "atlispor", "short": "TGASDF", "name": "Türkiye Geleneksel Atlı Spor Dalları Federasyonu", "kind": "program", "url": "https://www.tgasdf.gov.tr/"},
+    {"id": "gelenekselgures", "short": "TGGF", "name": "Türkiye Geleneksel Güreşler Federasyonu", "kind": "program", "url": "https://tggf.org.tr/"},
+    {"id": "gsdf", "short": "GSDF", "name": "Türkiye Geleneksel Spor Dalları Federasyonu", "kind": "program", "url": "https://gsdf.gov.tr/"},
+    {"id": "tgtof", "short": "TGTOF", "name": "Türkiye Geleneksel Türk Okçuluk Federasyonu", "kind": "program", "url": "https://tgtof.org.tr/"},
+    {"id": "halkoyunlari", "short": "THOF", "name": "Türkiye Halk Oyunları Federasyonu", "kind": "program", "url": "https://www.thof.gov.tr/"},
+    # Zihin, Yaygın & Sahne (ek)
+    {"id": "bric", "short": "TBF***", "name": "Türkiye Briç Federasyonu", "kind": "program", "url": "https://tbricfed.org.tr/takvim"},
+    {"id": "espor", "short": "TESFED", "name": "Türkiye Espor Federasyonu", "kind": "program", "url": "https://tesfed.org.tr/"},
+    {"id": "dans", "short": "TDSF", "name": "Türkiye Dans Sporları Federasyonu", "kind": "program", "url": "https://www.tdsf.org.tr/faaliyet-takvimi"},
+    # Diğer Branşlar & Motor Sporları (ek)
+    {"id": "binicilik", "short": "TBF****", "name": "Türkiye Binicilik Federasyonu", "kind": "program", "url": "https://binicilik.org.tr/"},
+    {"id": "golf", "short": "TGF*", "name": "Türkiye Golf Federasyonu", "kind": "program", "url": "https://www.tgf.org.tr/"},
+    {"id": "hokey", "short": "THF*", "name": "Türkiye Hokey Federasyonu", "kind": "program", "url": "https://www.turkhokey.gov.tr/"},
+    {"id": "gosbf", "short": "GOSBF", "name": "Türkiye Gelişmekte Olan Spor Branşları Federasyonu", "kind": "program", "url": "https://www.gosbf.org.tr/"},
+    {"id": "motosiklet", "short": "TMF*", "name": "Türkiye Motosiklet Federasyonu", "kind": "program", "url": "https://www.tmf.org.tr/"},
+    {"id": "tosfed", "short": "TOSFED", "name": "Türkiye Otomobil Sporları Federasyonu", "kind": "program", "url": "http://www.tosfed.org.tr/yaris-takvimleri/"},
 ]
 
 KEYWORDS_RE = re.compile(
