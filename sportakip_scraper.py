@@ -75,7 +75,7 @@ TARGETS = [
     {"id": "buzhokeyi", "short": "TBHF", "name": "Türkiye Buz Hokeyi Federasyonu", "kind": "program", "url": "https://www.tbhf.org.tr/"},
     {"id": "curling", "short": "TCF*", "name": "Türkiye Curling Federasyonu", "kind": "program", "url": "https://www.curling.gov.tr/"},
     # Dövüş & Güç
-    {"id": "kickboks", "short": "TKBF", "name": "Türkiye Kick Boks Federasyonu", "kind": "program", "url": "https://www.kickboks.gov.tr/"},
+    {"id": "kickboks", "short": "TKBF", "name": "Türkiye Kick Boks Federasyonu", "kind": "program", "url": "https://www.kickboks.gov.tr/", "autoCheck": False, "note": "403 firewall - manuel takip"},
     {"id": "muaythai", "short": "TMF", "name": "Türkiye Muaythai Federasyonu", "kind": "program", "url": "https://muaythai.gov.tr/"},
     {"id": "wushu", "short": "TWKF", "name": "Türkiye Wushu Kung Fu Federasyonu", "kind": "program", "url": "https://twkf.gov.tr/"},
     # Diğer Olimpik & Hedef / Takım
