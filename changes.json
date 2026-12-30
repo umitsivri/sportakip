@@ -1,6 +1,22 @@
 {
-  "checkedAt": "2026-12-30T05:30:00+00:00",
+  "checkedAt": "2026-12-30T02:01:18.012887+00:00",
   "totalTargets": 17,
   "newChanges": [],
-  "errors": []
+  "errors": [
+    {
+      "short": "TBF",
+      "url": "https://www.tbf.org.tr/faaliyetler",
+      "error": "403 Client Error: Forbidden for url: https://www.tbf.org.tr/faaliyetler"
+    },
+    {
+      "short": "TBF",
+      "url": "https://www.tbf.org.tr/egitim-kurulu/haberler",
+      "error": "403 Client Error: Forbidden for url: https://www.tbf.org.tr/egitim-kurulu/haberler"
+    },
+    {
+      "short": "TBF*",
+      "url": "https://bisiklet.org.tr/2026-yili-faaliyet-takvimi-yayinlandi/",
+      "error": "HTTPSConnectionPool(host='bisiklet.org.tr', port=443): Max retries exceeded with url: /2026-yili-faaliyet-takvimi-yayinlandi/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='bisiklet.org.tr', port=443) at 0x7f26410d8610>, 'Connection to bisiklet.org.tr timed out. (connect timeout=15)'))"
+    }
+  ]
 }
