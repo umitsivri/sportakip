@@ -1,17 +1,17 @@
 # SporTakip — Türkiye Spor Federasyonları Faaliyet & Hatırlatma Paneli (63 Federasyon)
 
-Bu paket, **SporTakip** web uygulamasını GitHub Pages ile ücretsiz yayınlamak ve `sportakip_scraper.py` betiğini GitHub Actions ile günde 1 kez otomatik çalıştırmak için hazırlanmıştır.
+Bu paket, **SporTakip** web uygulamasını GitHub Pages ile ücretsiz yayınlamak ve `sportakip_scraper.py` betiğini GitHub Actions ile ayda iki kez (ayın 1'i ve 16'sı, 08:30 TRT; yaklaşık 15 gün arayla) otomatik çalıştırmak için hazırlanmıştır.
 
 ## Paket İçeriği
 - `index.html`: 63 tanımlı federasyon (8 kategori filtresi + 63 federasyon kartı görseli), giriş bilgilendirme penceresi, hazır Google ulaşım/otel aramaları, Google Takvim / `.ics`, WhatsApp/Telegram paylaşımı, yanıp sönen eski faaliyetler butonu ve canlı JSON okuma.
 - `federations.json`: 63 federasyonun kategori ve resmi URL listesi (temiz JSON dökümü).
-- `activities.json`: Yıllık faaliyet takvimi başlangıç verileri.
-- `changes.json`: `sportakip_scraper.py` tarafından günlük güncellenen son duyuru ve PDF değişiklikleri.
-- `sportakip_scraper.py`: 63 federasyon için 70 URL tanımı içeren Python betiği (68 URL otomatik taranır; TBF’nin 2 URL’si 403 güvenlik duvarı nedeniyle manuel takipte kalır; `robots.txt` kontrolü, 30 saniye zaman aşımı ve 1 tekrar deneme uygulanır).
+- `activities.json`: 12 federasyondan 58 doğrulanmış gerçek 2027 faaliyeti.
+- `changes.json`: `sportakip_scraper.py` tarafından her otomatik veya elle başlatılan tarama sonrasında güncellenen duyuru ve PDF değişiklikleri.
+- `sportakip_scraper.py`: 63 federasyon için 70 hedef tanımı içerir; TBF'nin 2 hedefi ile Kick Boks'un 403 engeli nedeniyle 1 hedef manuel takiptedir. Diğer hedeflerde `robots.txt` kontrolü, 30 saniye zaman aşımı ve 1 tekrar deneme uygulanır.
 - `requirements.txt`: Gerekli Python paketleri (`requests`, `beautifulsoup4`).
-- `.github/workflows/daily-check.yml`: Her sabah Türkiye saati 08:30'da otomatik kontrol çalıştıran GitHub Actions ayarı.
+- `.github/workflows/daily-check.yml`: Her ayın 1'i ve 16'sında Türkiye saati 08:30'da (UTC 05:30) otomatik kontrol çalıştıran GitHub Actions ayarı. Elle başlatma da açıktır.
 
 ## Güncelleme (Mevcut Depo İçin)
-1. ZIP içindeki `index.html`, `federations.json`, `sportakip_scraper.py` ve `README.md` dosyalarını mevcut `umitsivri/sportakip` deponuza yükleyin (mevcut `state.json` ve `changes.json` dosyalarınız korunabilir).
-2. **Actions → SporTakip Gunluk Kontrol → Run workflow** diyerek 63 federasyonlu yeni taramayı çalıştırın.
+1. Paket güncellemelerini mevcut `umitsivri/sportakip` deposuna aktarırken yalnızca değişen dosyaları güncelleyin. TİESF ve TOSSFED için düzeltilmiş bağlantıları içeren `federations.json` dosyasını eski paket sürümüyle ezmeyin.
+2. Zamanlamalı kontrol **Actions → SporTakip 15 Gunluk Kontrol** altında görünür; aynı bölümden **Run workflow** ile elle başlatılabilir.
 3. Telegram bildirimi için **Settings → Secrets and variables → Actions** altına `TELEGRAM_BOT_TOKEN` ve `TELEGRAM_CHAT_ID` ekleyin.

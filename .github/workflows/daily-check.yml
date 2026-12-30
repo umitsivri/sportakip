@@ -1,8 +1,8 @@
-name: SporTakip Gunluk Kontrol
+name: SporTakip 15 Gunluk Kontrol
 
 on:
   schedule:
-    - cron: "30 5 * * *" # Her sabah Turkiye saati 08:30 (UTC 05:30)
+    - cron: "30 5 1,16 * *" # Her ayin 1'i ve 16'si Turkiye saati 08:30 (UTC 05:30)
   workflow_dispatch: # Istediginiz an elle de calistirabilirsiniz
 
 permissions:
@@ -31,5 +31,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add state.json changes.json
-          git diff --staged --quiet || git commit -m "chore: gunluk faaliyet kontrolu"
+          git diff --staged --quiet || git commit -m "chore: 15 gunluk faaliyet kontrolu"
           git push
