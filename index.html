@@ -371,10 +371,17 @@
           <h2 class="text-lg sm:text-xl font-bold text-slate-900">Faaliyet Programı Dizini</h2>
           <p class="text-xs sm:text-sm text-slate-500">Herhangi bir etkinliğe tıklayıp detayları inceleyebilir veya tek tıkla hatırlatma ekleyebilirsiniz.</p>
         </div>
-        <button type="button" id="exportJsonBtn" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 transition">
-          <i data-lucide="download" class="w-3.5 h-3.5"></i>
-          JSON Dışa Aktar
-        </button>
+        <div class="flex items-center gap-2 shrink-0">
+          <button type="button" id="exportBulkIcsBtn" class="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-800 hover:bg-emerald-100 transition" title="Takip ettiğiniz veya filtrelenen yaklaşan etkinlikleri tek .ics dosyasında indir">
+            <i data-lucide="calendar-arrow-down" class="w-3.5 h-3.5"></i>
+            <span class="hidden sm:inline">Toplu .ics İndir</span>
+            <span class="sm:hidden">.ics</span>
+          </button>
+          <button type="button" id="exportJsonBtn" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 transition">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+            JSON Dışa Aktar
+          </button>
+        </div>
       </div>
 
       <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
@@ -409,7 +416,16 @@
           <h2 class="text-lg sm:text-xl font-bold text-slate-900">Hatırlatmalarım</h2>
           <p class="text-xs sm:text-sm text-slate-500">Seçtiğiniz faaliyetler veya özel notlar için bildirim planı (tarayıcınızda yerel olarak saklanır).</p>
         </div>
-        <div class="flex items-center gap-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" id="exportPrefsBtn" class="px-2.5 py-2 text-xs font-medium rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 transition inline-flex items-center gap-1" title="Takipler, hatırlatmalar ve çıkış ilini yedekle">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+            <span class="hidden sm:inline">Yedekle</span>
+          </button>
+          <label class="px-2.5 py-2 text-xs font-medium rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 transition inline-flex items-center gap-1 cursor-pointer" title="Önceden indirdiğiniz yedek dosyasını yükle">
+            <i data-lucide="upload" class="w-3.5 h-3.5"></i>
+            <span class="hidden sm:inline">Geri Yükle</span>
+            <input type="file" id="importPrefsInput" accept=".json,application/json" class="hidden" />
+          </label>
           <select id="reminderStatusFilter" class="px-3 py-2 text-xs sm:text-sm rounded-xl border border-slate-200 bg-white">
             <option value="active">Aktifler</option>
             <option value="all">Tümü</option>
@@ -699,10 +715,14 @@
           <label for="reportNoteInput" class="block text-xs font-semibold text-slate-700 mb-1">Açıklama (isteğe bağlı)</label>
           <textarea id="reportNoteInput" rows="3" placeholder="Doğru tarih, yeni salon adı veya resmi duyuru linki..." class="w-full px-3 py-2 text-sm rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-500/20 focus:border-red-500"></textarea>
         </div>
-        <p class="text-[11px] text-slate-500">Prototip modunda bildirimler tarayıcınızda yerel olarak kaydedilir; canlı sürümde yönetici paneline iletilir.</p>
-        <div class="flex justify-end gap-2 pt-1">
-          <button type="button" id="cancelReportBtn" class="px-4 py-2 rounded-xl border border-slate-200 text-sm font-medium text-slate-600 hover:bg-slate-50">Vazgeç</button>
-          <button type="submit" class="px-4 py-2 rounded-xl bg-red-600 text-white text-sm font-semibold hover:bg-red-700 shadow-sm">Bildirimi Gönder</button>
+        <p class="text-[11px] text-slate-500">Yerel kayıt tarayıcınızda saklanır; düzeltme talebinin doğrudan proje sahibine ulaşması için GitHub Issue ile bildirebilirsiniz.</p>
+        <div class="flex flex-wrap items-center justify-end gap-2 pt-1">
+          <button type="button" id="cancelReportBtn" class="px-3.5 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm font-medium text-slate-600 hover:bg-slate-50">Vazgeç</button>
+          <button type="button" id="reportGithubBtn" class="px-3.5 py-2 rounded-xl border border-slate-800 bg-slate-900 text-white text-xs sm:text-sm font-semibold hover:bg-slate-800 inline-flex items-center gap-1.5">
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            GitHub Issue Aç
+          </button>
+          <button type="submit" class="px-3.5 py-2 rounded-xl bg-red-600 text-white text-xs sm:text-sm font-semibold hover:bg-red-700 shadow-sm">Yerel Kaydet</button>
         </div>
       </form>
     </div>
@@ -2245,7 +2265,10 @@
             <td class="py-3.5 px-4 hidden sm:table-cell text-xs text-slate-700">${escapeHtml(ev.city)}</td>
             <td class="py-3.5 px-4 hidden lg:table-cell text-xs text-slate-600 whitespace-nowrap">${formatDateTr(ev.deadline)}</td>
             <td class="py-3.5 px-4 whitespace-nowrap">
-              <span class="inline-flex px-2 py-0.5 rounded-full text-[11px] font-semibold ${statusBadgeClass(ev.status)}">${ev.status}</span>
+              <div class="flex flex-col items-start gap-1">
+                <span class="inline-flex px-2 py-0.5 rounded-full text-[11px] font-semibold ${statusBadgeClass(ev.status)}">${ev.status}</span>
+                ${getCountdownBadge(ev)}
+              </div>
             </td>
             <td class="py-3.5 px-4 text-right whitespace-nowrap">
               <button type="button" data-quick-rem="${ev.id}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-700 hover:text-red-600 hover:border-red-200 transition">
@@ -2448,6 +2471,120 @@
       a.click();
       URL.revokeObjectURL(url);
       showToast('.ics takvim dosyası indirildi!', 'success');
+    }
+
+    function getCountdownBadge(ev) {
+      const refIso = (ev.deadline && daysUntil(ev.deadline) >= 0) ? ev.deadline : ev.start;
+      if (!refIso) return '';
+      const d = daysUntil(refIso);
+      if (d < 0) return '';
+      const isDeadline = Boolean(ev.deadline && refIso === ev.deadline);
+      if (d === 0) return `<span class="inline-flex px-1.5 py-0.5 rounded text-[10px] font-bold bg-red-100 text-red-700">${isDeadline ? 'Son gün!' : 'Bugün'}</span>`;
+      if (d <= 3) return `<span class="inline-flex px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-800">${isDeadline ? `Son ${d} gün` : `${d} gün kaldı`}</span>`;
+      if (d <= 7) return `<span class="inline-flex px-1.5 py-0.5 rounded text-[10px] font-semibold bg-sky-50 text-sky-700 border border-sky-200">${isDeadline ? `Son ${d} gün` : 'Bu hafta'}</span>`;
+      return '';
+    }
+
+    function escapeICSText(value) {
+      return String(value ?? '')
+        .replace(/\\/g, '\\\\')
+        .replace(/\r\n|\r|\n/g, '\\n')
+        .replace(/,/g, '\\,')
+        .replace(/;/g, '\\;');
+    }
+
+    function downloadBulkICS() {
+      const upcomingAll = getFilteredActivities().filter(ev => ev.end >= TODAY.toISOString().slice(0, 10));
+      const favSet = new Set(state.favorites || []);
+      const list = favSet.size > 0
+        ? upcomingAll.filter(ev => favSet.has(ev.fedId))
+        : upcomingAll;
+      if (!list.length) {
+        showToast(favSet.size > 0 ? 'Takip ettiğiniz federasyonlar için yaklaşan faaliyet bulunamadı.' : 'İndirilecek yaklaşan faaliyet bulunamadı.', 'info');
+        return;
+      }
+      const eventsBlock = list.map(ev => {
+        const fed = getFed(ev.fedId);
+        const dtStart = ev.start.replace(/-/g, '');
+        const endObj = new Date(ev.end + 'T00:00:00');
+        endObj.setDate(endObj.getDate() + 1);
+        const dtEnd = `${endObj.getFullYear()}${String(endObj.getMonth() + 1).padStart(2, '0')}${String(endObj.getDate()).padStart(2, '0')}`;
+        const loc = ev.venue ? `${ev.venue}, ${ev.city}` : ev.city;
+        const targetUrl = ev.detailUrl || fed.programUrl || fed.url || '';
+        const desc = `${fed.name} - ${ev.category} (${ev.type})\nKaynak: ${targetUrl}`;
+        return [
+          'BEGIN:VEVENT',
+          `UID:${ev.id}@sportakip`,
+          `DTSTART;VALUE=DATE:${dtStart}`,
+          `DTEND;VALUE=DATE:${dtEnd}`,
+          `SUMMARY:${escapeICSText(`[${fed.short}] ${ev.title}`)}`,
+          `LOCATION:${escapeICSText(loc)}`,
+          `DESCRIPTION:${escapeICSText(desc)}`,
+          'END:VEVENT'
+        ].join('\r\n');
+      }).join('\r\n');
+      const ics = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//SporTakip//TR',
+        'X-WR-CALNAME:SporTakip 2027 Takvimi',
+        eventsBlock,
+        'END:VCALENDAR'
+      ].join('\r\n');
+      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = favSet.size > 0 ? 'sportakip-takiplerim-2027.ics' : 'sportakip-takvim-2027.ics';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast(`${list.length} yaklaşan etkinlik tek .ics dosyasında indirildi!`, 'success');
+    }
+
+    function exportUserPrefs() {
+      const payload = {
+        app: 'SporTakip',
+        version: 1,
+        exportedAt: new Date().toISOString(),
+        favorites: state.favorites || [],
+        reminders: state.reminders || [],
+        originCity: state.originCity || ''
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'sportakip-yedek.json';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Kişisel takip ve hatırlatma yedeği indirildi.', 'success');
+    }
+
+    function importUserPrefs(file) {
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const data = JSON.parse(String(reader.result || '{}'));
+          if (Array.isArray(data.favorites)) {
+            state.favorites = data.favorites;
+            saveStorage('sportakip_favorites_v1', state.favorites);
+          }
+          if (Array.isArray(data.reminders)) {
+            state.reminders = data.reminders;
+            saveStorage('sportakip_reminders_v1', state.reminders);
+          }
+          if (typeof data.originCity === 'string') {
+            state.originCity = data.originCity;
+            saveStorage('sportakip_origin_city_v1', state.originCity);
+          }
+          renderActiveView();
+          showToast('Yedek başarıyla geri yüklendi!', 'success');
+        } catch (err) {
+          showToast('Geçersiz yedek dosyası.', 'info');
+        }
+      };
+      reader.readAsText(file, 'utf-8');
     }
 
     function openReportModal(ev) {
@@ -2668,6 +2805,31 @@
         saveStorage('sportakip_reports_v1', state.reports);
         closeReportModal();
         showToast('Geri bildiriminiz kaydedildi, teşekkürler!', 'success');
+      });
+      document.getElementById('exportBulkIcsBtn').addEventListener('click', downloadBulkICS);
+      document.getElementById('exportPrefsBtn').addEventListener('click', exportUserPrefs);
+      document.getElementById('importPrefsInput').addEventListener('change', e => {
+        const f = e.target.files && e.target.files[0];
+        importUserPrefs(f);
+        e.target.value = '';
+      });
+      document.getElementById('reportGithubBtn').addEventListener('click', () => {
+        const ev = ACTIVITIES.find(a => a.id === state.detailEventId);
+        if (!ev) return;
+        const fed = getFed(ev.fedId);
+        const reason = document.getElementById('reportReasonSelect').value;
+        const note = document.getElementById('reportNoteInput').value.trim();
+        const title = `[Hatalı Bilgi] [${fed.short}] ${ev.title}`;
+        const body = [
+          `**Federasyon:** ${fed.name} (${fed.short})`,
+          `**Etkinlik:** ${ev.title}`,
+          `**Kayıtlı Tarih:** ${formatRange(ev.start, ev.end)}`,
+          `**Sorun Türü:** ${reason}`,
+          `**Resmi Bağlantı:** ${ev.detailUrl || fed.programUrl || fed.url || ''}`,
+          note ? `\n**Açıklama:**\n${note}` : ''
+        ].filter(Boolean).join('\n');
+        const ghUrl = `https://github.com/umitsivri/sportakip/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+        window.open(ghUrl, '_blank', 'noopener,noreferrer');
       });
       document.getElementById('detailOriginSelect').addEventListener('change', e => {
         state.originCity = e.target.value;
@@ -2890,10 +3052,10 @@
           }
         }
       } catch (e) {
-        // Fallback silently to embedded sample ACTIVITIES
+        // Keep the embedded activity list if the external feed is unavailable.
       }
 
-      // 2) Try loading changes.json (written daily by sportakip_scraper.py)
+      // 2) Try loading changes.json (updated by scheduled or manual scraper runs)
       try {
         const res = await fetch('./changes.json', { cache: 'no-store' });
         if (res.ok) {
@@ -2926,7 +3088,11 @@
       if (loadedLiveActivities || loadedLiveChanges) {
         const badge = document.getElementById('dataSourceBadge');
         if (badge) {
-          badge.textContent = loadedLiveActivities && loadedLiveChanges ? 'Canlı JSON Bağlı' : 'Kısmi Canlı Veri';
+          const checkedEl = document.getElementById('lastCheckedText');
+          const shortDate = (checkedEl && checkedEl.textContent && checkedEl.textContent.trim() !== '—')
+            ? ` · ${checkedEl.textContent.trim().split(' ').slice(0, 2).join(' ')}`
+            : '';
+          badge.textContent = (loadedLiveActivities && loadedLiveChanges ? 'Canlı JSON Bağlı' : 'Kısmi Canlı Veri') + shortDate;
           badge.className = 'hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-emerald-50 text-emerald-800 border border-emerald-200 shrink-0';
         }
         renderActiveView();
