@@ -1,22 +1,140 @@
 {
-  "checkedAt": "2026-12-30T02:01:18.012887+00:00",
-  "totalTargets": 17,
-  "newChanges": [],
-  "errors": [
+  "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+  "totalTargets": 70,
+  "newChanges": [
+    {
+      "fedId": "voleybol",
+      "short": "TVF",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "TVF DUYURULAR Veteranlar Turnuvası Hakkında Duyuru 29 Aralık 2026",
+      "detailUrl": "https://tvf.org.tr/icerik/veteranlar-turnuvasi-hakkinda-duyuru1",
+      "isPdf": false,
+      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+    },
+    {
+      "fedId": "voleybol",
+      "short": "TVF",
+      "kind": "duyuru",
+      "changeType": "NEW_LINK",
+      "title": "Veteranlar Turnuvası Hakkında Duyuru 29 Aralık 2026",
+      "detailUrl": "https://tvf.org.tr/icerik/veteranlar-turnuvasi-hakkinda-duyuru1",
+      "isPdf": false,
+      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+    },
+    {
+      "fedId": "judo",
+      "short": "TJF",
+      "kind": "duyuru",
+      "changeType": "NEW_LINK",
+      "title": "E-Turnuva",
+      "detailUrl": "https://turnuva.judo.org.tr",
+      "isPdf": false,
+      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+    },
+    {
+      "fedId": "karate",
+      "short": "TKF",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "Turnuvalar",
+      "detailUrl": "https://karate.gov.tr/turnuvalar.php",
+      "isPdf": false,
+      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+    },
+    {
+      "fedId": "karate",
+      "short": "TKF",
+      "kind": "egitim",
+      "changeType": "NEW_LINK",
+      "title": "Turnuvalar",
+      "detailUrl": "https://karate.gov.tr/turnuvalar.php",
+      "isPdf": false,
+      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+    },
+    {
+      "fedId": "tenis",
+      "short": "TTenF",
+      "kind": "duyuru",
+      "changeType": "NEW_LINK",
+      "title": "Ulusal Turnuvalar",
+      "detailUrl": "https://www.ikort.com.tr/turnuvalar",
+      "isPdf": false,
+      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+    },
+    {
+      "fedId": "tenis",
+      "short": "TTenF",
+      "kind": "duyuru",
+      "changeType": "NEW_LINK",
+      "title": "Uluslararası Turnuvalar",
+      "detailUrl": "https://www.ttf.org.tr/tr/uluslararasi-turnuvalar",
+      "isPdf": false,
+      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+    },
+    {
+      "fedId": "tenis",
+      "short": "TTenF",
+      "kind": "duyuru",
+      "changeType": "NEW_LINK",
+      "title": "Padel Milli Takım Belirleme Turnuvası Padel Milli Takım Belirleme Turnuvası 25 Aralık 2026 Detaylar",
+      "detailUrl": "https://www.ttf.org.tr/tr/duyuru-detay/615",
+      "isPdf": false,
+      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+    },
+    {
+      "fedId": "tenis",
+      "short": "TTenF",
+      "kind": "duyuru",
+      "changeType": "NEW_LINK",
+      "title": "Türkiye Tenis Ligi Finalleri Altyapı Desteği 2026 Türkiye Tenis Ligi Finalleri'ne katılan kulüplerimizin 100 bin TL altyapı desteğinden faydalanması için aşağıd",
+      "detailUrl": "https://www.ttf.org.tr/tr/duyuru-detay/603",
+      "isPdf": false,
+      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+    },
+    {
+      "fedId": "tenis",
+      "short": "TTenF",
+      "kind": "egitim",
+      "changeType": "NEW_LINK",
+      "title": "Ulusal Turnuvalar",
+      "detailUrl": "https://www.ikort.com.tr/turnuvalar",
+      "isPdf": false,
+      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+    },
+    {
+      "fedId": "tenis",
+      "short": "TTenF",
+      "kind": "egitim",
+      "changeType": "NEW_LINK",
+      "title": "Uluslararası Turnuvalar",
+      "detailUrl": "https://www.ttf.org.tr/tr/uluslararasi-turnuvalar",
+      "isPdf": false,
+      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+    }
+  ],
+  "skipped": [
     {
       "short": "TBF",
       "url": "https://www.tbf.org.tr/faaliyetler",
-      "error": "403 Client Error: Forbidden for url: https://www.tbf.org.tr/faaliyetler"
+      "reason": "403 firewall - manuel takip"
     },
     {
       "short": "TBF",
       "url": "https://www.tbf.org.tr/egitim-kurulu/haberler",
-      "error": "403 Client Error: Forbidden for url: https://www.tbf.org.tr/egitim-kurulu/haberler"
+      "reason": "403 firewall - manuel takip"
+    }
+  ],
+  "errors": [
+    {
+      "short": "TKBF",
+      "url": "https://www.kickboks.gov.tr/",
+      "error": "403 Client Error: Forbidden for url: https://www.kickboks.gov.tr/"
     },
     {
-      "short": "TBF*",
-      "url": "https://bisiklet.org.tr/2026-yili-faaliyet-takvimi-yayinlandi/",
-      "error": "HTTPSConnectionPool(host='bisiklet.org.tr', port=443): Max retries exceeded with url: /2026-yili-faaliyet-takvimi-yayinlandi/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='bisiklet.org.tr', port=443) at 0x7f26410d8610>, 'Connection to bisiklet.org.tr timed out. (connect timeout=15)'))"
+      "short": "TMF",
+      "url": "https://muaythai.gov.tr/",
+      "error": "522 Server Error: <none> for url: https://muaythai.gov.tr/"
     }
   ]
 }
