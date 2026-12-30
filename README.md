@@ -20,3 +20,9 @@ Bu paket, **SporTakip** web uygulamasını GitHub Pages ile ücretsiz yayınlama
 3. Telegram bildirimi için **Settings → Secrets and variables → Actions** altına `TELEGRAM_BOT_TOKEN` ve `TELEGRAM_CHAT_ID` ekleyin.
 4. Yarı otomatik faaliyet önerilerini açmak için **Settings → Secrets and variables → Actions** altında `GEMINI_API_KEY` secret'ını tanımlayın. Anahtar yoksa PR adımı atlanır; anahtar varsa çıkarılan faaliyetler ana dala yazılmadan PR'da incelenmek üzere sunulur. PR'ı birleştirmeden önce etkinliği resmi kaynakta doğrulayın.
 5. PR oluşturma izni için **Settings → Actions → General → Workflow permissions** bölümünde GitHub Actions'ın Pull Request oluşturmasına izin verin.
+
+## Telegram Kanalı ve GitHub Desteği
+- Telegram duyuru kanalına [katılın](https://t.me/+ohcIFqnF7VQxYmVk).
+- Projeyi yararlı bulduysanız [GitHub'da yıldızlayın](https://github.com/umitsivri/sportakip).
+- Telegram özetleri için `TELEGRAM_BOT_TOKEN` (@BotFather'dan alınan token) ve `TELEGRAM_CHAT_ID` secret'larını ekleyin. Botu özel kanala yönetici olarak ekleyin; `TELEGRAM_CHAT_ID`, `-100...` ile başlayan sayısal kanal ID'sidir ve kanaldaki bir mesajı `@userinfobot` hesabına ileterek bulunabilir.
+- Tarama özeti yeni değişiklik olmasa da gönderilir; hedef/yeni/atlanan/hata sayıları, en fazla 12 yeni bağlantı, canlı site ve GitHub yıldız bağlantısı bulunur.

@@ -203,24 +203,62 @@ def save_json(path: Path, payload: object) -> None:
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-def send_telegram_summary(changes: list[dict]) -> None:
+def send_telegram_summary(
+    changes: list[dict],
+    skipped: list[dict] | None = None,
+    errors: list[dict] | None = None,
+    total_targets: int = 0,
+) -> None:
     token = os.getenv("TELEGRAM_BOT_TOKEN")
     chat_id = os.getenv("TELEGRAM_CHAT_ID")
-    if not token or not chat_id or not changes:
+    if not token or not chat_id:
         return
 
-    lines = ["SporTakip — Yeni Değişiklik Özeti", ""]
-    for ch in changes[:15]:
-        lines.append(f"[{ch['short']}] {ch['title']}\n{ch['detailUrl']}")
-    text = "\n\n".join(lines)[:4000]
+    skipped_count = len(skipped or [])
+    error_count = len(errors or [])
+    entries = [
+        f"• [{ch['short']}] {ch['title']}\n{ch['detailUrl']}"
+        for ch in changes[:12]
+    ]
+
+    def build_message(selected_entries: list[str]) -> str:
+        lines = [
+            "SporTakip — 15 Günlük Tarama Özeti",
+            (
+                f"Kontrol: {total_targets} adres | Yeni: {len(changes)} | "
+                f"Manuel/Atlanan: {skipped_count} | Hata: {error_count}"
+            ),
+            "",
+        ]
+        if changes:
+            lines.append("Öne çıkan yeni duyuru ve faaliyetler:")
+            lines.extend(selected_entries)
+            remaining = len(changes) - len(selected_entries)
+            if remaining > 0:
+                lines.append(f"... ve {remaining} kayıt daha.")
+        else:
+            lines.append("Bu taramada yeni duyuru veya değişiklik tespit edilmedi.")
+        lines.extend([
+            "",
+            "Canlı takip: https://umitsivri.github.io/sportakip",
+            "Destek olmak için GitHub'da yıldızla: https://github.com/umitsivri/sportakip",
+        ])
+        return "\n".join(lines)
+
+    text = build_message(entries)
+    while len(text) > 4000 and entries:
+        entries.pop()
+        text = build_message(entries)
 
     api_url = f"https://api.telegram.org/bot{token}/sendMessage"
     try:
-        requests.post(
+        response = requests.post(
             api_url,
             json={"chat_id": chat_id, "text": text, "disable_web_page_preview": True},
-            timeout=10,
+            timeout=15,
         )
+        response.raise_for_status()
+        print("[Telegram] Özet mesajı gönderildi.")
     except requests.RequestException as exc:
         print(f"[Telegram] Gönderilemedi: {exc}")
 
@@ -301,7 +339,7 @@ def run_check() -> None:
     })
 
     print(f"\nTamamlandı: {len(changes)} yeni değişiklik, {len(skipped)} manuel/atlanan, {len(errors)} erişim hatası.")
-    send_telegram_summary(changes)
+    send_telegram_summary(changes, skipped=skipped, errors=errors, total_targets=len(TARGETS))
 
 
 if __name__ == "__main__":
