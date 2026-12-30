@@ -1,0 +1,406 @@
+[
+  {
+    "id": "atletizm",
+    "name": "Türkiye Atletizm Federasyonu",
+    "short": "TAF",
+    "cat": "Olimpik & Salon",
+    "color": "#2563eb",
+    "icon": "activity",
+    "url": "https://taf.org.tr/",
+    "programUrl": "https://taf.org.tr/ova_doc/faaliyet-takvimi/"
+  },
+  {
+    "id": "yuzme",
+    "name": "Türkiye Yüzme Federasyonu",
+    "short": "TYF",
+    "cat": "Su & Doğa",
+    "color": "#0284c7",
+    "icon": "waves",
+    "url": "https://www.tyf.gov.tr/",
+    "programUrl": "https://www.tyf.gov.tr/haber/2025-2026-sezonu-yuzme-faaliyet-takvimi-yayinda.html",
+    "eduUrl": "https://www.tyf.gov.tr/online-islemler/"
+  },
+  {
+    "id": "basketbol",
+    "name": "Türkiye Basketbol Federasyonu",
+    "short": "TBF",
+    "cat": "Olimpik & Salon",
+    "color": "#ea580c",
+    "icon": "circle-dot",
+    "url": "https://www.tbf.org.tr/",
+    "programUrl": "https://www.tbf.org.tr/faaliyetler",
+    "eduUrl": "https://www.tbf.org.tr/egitim-kurulu/haberler"
+  },
+  {
+    "id": "voleybol",
+    "name": "Türkiye Voleybol Federasyonu",
+    "short": "TVF",
+    "cat": "Olimpik & Salon",
+    "color": "#e11d48",
+    "icon": "trophy",
+    "url": "https://tvf.org.tr/",
+    "programUrl": "https://tvf.org.tr/milli-takim-faaliyet-programi",
+    "eduUrl": "https://tvf.org.tr/icerikler/duyurular"
+  },
+  {
+    "id": "taekwondo",
+    "name": "Türkiye Taekwondo Federasyonu",
+    "short": "TTF",
+    "cat": "Dövüş & Güç",
+    "color": "#7c3aed",
+    "icon": "flame",
+    "url": "https://www.turkiyetaekwondofed.gov.tr/",
+    "programUrl": "https://www.turkiyetaekwondofed.gov.tr/faaliyet-takvimi/"
+  },
+  {
+    "id": "gures",
+    "name": "Türkiye Güreş Federasyonu",
+    "short": "TGF",
+    "cat": "Dövüş & Güç",
+    "color": "#dc2626",
+    "icon": "shield",
+    "url": "https://tgf.tr/",
+    "programUrl": "https://tgf.tr/faaliyet-programi"
+  },
+  {
+    "id": "judo",
+    "name": "Türkiye Judo Federasyonu",
+    "short": "TJF",
+    "cat": "Dövüş & Güç",
+    "color": "#0d9488",
+    "icon": "shield-check",
+    "url": "https://judo.org.tr/",
+    "programUrl": "https://judo.org.tr/duyurular",
+    "eduUrl": "https://judo.org.tr/duyurular"
+  },
+  {
+    "id": "karate",
+    "name": "Türkiye Karate Federasyonu",
+    "short": "TKF",
+    "cat": "Dövüş & Güç",
+    "color": "#4f46e5",
+    "icon": "zap",
+    "url": "https://www.karate.gov.tr/",
+    "programUrl": "https://www.karate.gov.tr/faaliyetler.php",
+    "eduUrl": "https://karate.gov.tr/kurslar_takvim.php"
+  },
+  {
+    "id": "cimnastik",
+    "name": "Türkiye Cimnastik Federasyonu",
+    "short": "TCF",
+    "cat": "Olimpik & Salon",
+    "color": "#db2777",
+    "icon": "sparkles",
+    "url": "https://www.tcf.gov.tr/",
+    "programUrl": "https://www.tcf.gov.tr/faaliyetler/",
+    "eduUrl": "https://www.tcf.gov.tr/kurslar/"
+  },
+  {
+    "id": "tenis",
+    "name": "Türkiye Tenis Federasyonu",
+    "short": "TTenF",
+    "cat": "Olimpik & Salon",
+    "color": "#16a34a",
+    "icon": "award",
+    "url": "https://www.ttf.org.tr/",
+    "programUrl": "https://www.ttf.org.tr/tr/duyurular/performans-duyurulari",
+    "eduUrl": "https://www.ttf.org.tr/tr/duyurular/antrenor-duyurulari"
+  },
+  {
+    "id": "bisiklet",
+    "name": "Türkiye Bisiklet Federasyonu",
+    "short": "TBF*",
+    "cat": "Su & Doğa",
+    "color": "#ca8a04",
+    "icon": "bike",
+    "url": "https://bisiklet.org.tr/",
+    "programUrl": "https://bisiklet.org.tr/2026-yili-faaliyet-takvimi-yayinlandi/"
+  },
+  {
+    "id": "okculuk",
+    "name": "Türkiye Okçuluk Federasyonu",
+    "short": "TOF",
+    "cat": "Olimpik & Salon",
+    "color": "#475569",
+    "icon": "target",
+    "url": "https://www.okculuk.org.tr/",
+    "programUrl": "https://www.okculuk.org.tr/faaliyet-programi/"
+  },
+  {
+    "id": "masatenisi",
+    "name": "Türkiye Masa Tenisi Federasyonu",
+    "short": "TMTF",
+    "cat": "Olimpik & Salon",
+    "color": "#0f766e",
+    "icon": "disc",
+    "url": "https://tmtf.gov.tr/",
+    "programUrl": "https://tmtf.gov.tr/takvim"
+  },
+  {
+    "id": "halter",
+    "name": "Türkiye Halter Federasyonu",
+    "short": "THF",
+    "cat": "Dövüş & Güç",
+    "color": "#b91c1c",
+    "icon": "dumbbell",
+    "url": "https://www.halter.gov.tr/",
+    "programUrl": "https://www.halter.gov.tr/turkiye-halter-federasyonu-2026-faaliyet-programi-duyurusu/"
+  },
+  {
+    "id": "boks",
+    "name": "Türkiye Boks Federasyonu",
+    "short": "TBoksF",
+    "cat": "Dövüş & Güç",
+    "color": "#991b1b",
+    "icon": "shield-alert",
+    "url": "https://www.turkboks.gov.tr/",
+    "programUrl": "https://www.turkboks.gov.tr/faaliyet-takvimi/",
+    "eduUrl": "https://www.turkboks.gov.tr/category/duyuru/"
+  },
+  {
+    "id": "eskrim",
+    "name": "Türkiye Eskrim Federasyonu",
+    "short": "TEF",
+    "cat": "Olimpik & Salon",
+    "color": "#334155",
+    "icon": "swords",
+    "url": "https://www.eskrim.org.tr/",
+    "programUrl": "https://www.eskrim.org.tr/faaliyet-takvimi-40.html"
+  },
+  {
+    "id": "badminton",
+    "name": "Türkiye Badminton Federasyonu",
+    "short": "TBadF",
+    "cat": "Olimpik & Salon",
+    "color": "#047857",
+    "icon": "feather",
+    "url": "https://www.badminton.org.tr/",
+    "programUrl": "https://www.badminton.org.tr/faaliyet-takvimi/"
+  },
+  {
+    "id": "hentbol",
+    "name": "Türkiye Hentbol Federasyonu",
+    "short": "THentF",
+    "cat": "Olimpik & Salon",
+    "color": "#4338ca",
+    "icon": "circle",
+    "url": "https://thf.org.tr/",
+    "programUrl": "https://arsiv.thf.org.tr/"
+  },
+  {
+    "id": "yelken",
+    "name": "Türkiye Yelken Federasyonu",
+    "short": "TYelF",
+    "cat": "Su & Doğa",
+    "color": "#0369a1",
+    "icon": "sailboat",
+    "url": "https://www.tyf.org.tr/"
+  },
+  {
+    "id": "kurek",
+    "name": "Türkiye Kürek Federasyonu",
+    "short": "TKürek",
+    "cat": "Su & Doğa",
+    "color": "#0e7490",
+    "icon": "waves",
+    "url": "https://tkf.gov.tr/"
+  },
+  {
+    "id": "kano",
+    "name": "Türkiye Kano Federasyonu",
+    "short": "TKano",
+    "cat": "Su & Doğa",
+    "color": "#155e75",
+    "icon": "navigation",
+    "url": "https://kano.org.tr/"
+  },
+  {
+    "id": "sutopu",
+    "name": "Türkiye Sutopu Federasyonu",
+    "short": "TSF*",
+    "cat": "Su & Doğa",
+    "color": "#0284c7",
+    "icon": "droplets",
+    "url": "https://sutopu.org.tr/"
+  },
+  {
+    "id": "triatlon",
+    "name": "Türkiye Triatlon Federasyonu",
+    "short": "TTF*",
+    "cat": "Su & Doğa",
+    "color": "#0891b2",
+    "icon": "timer",
+    "url": "https://www.triatlon.org.tr/"
+  },
+  {
+    "id": "buzpateni",
+    "name": "Türkiye Buz Pateni Federasyonu",
+    "short": "TBPF",
+    "cat": "Kış Sporları",
+    "color": "#3b82f6",
+    "icon": "snowflake",
+    "url": "https://www.buzpateni.org.tr/"
+  },
+  {
+    "id": "buzhokeyi",
+    "name": "Türkiye Buz Hokeyi Federasyonu",
+    "short": "TBHF",
+    "cat": "Kış Sporları",
+    "color": "#1d4ed8",
+    "icon": "snowflake",
+    "url": "https://www.tbhf.org.tr/"
+  },
+  {
+    "id": "curling",
+    "name": "Türkiye Curling Federasyonu",
+    "short": "TCF*",
+    "cat": "Kış Sporları",
+    "color": "#2563eb",
+    "icon": "disc",
+    "url": "https://www.curling.gov.tr/"
+  },
+  {
+    "id": "kickboks",
+    "name": "Türkiye Kick Boks Federasyonu",
+    "short": "TKBF",
+    "cat": "Dövüş & Güç",
+    "color": "#be123c",
+    "icon": "flame",
+    "url": "https://www.kickboks.gov.tr/"
+  },
+  {
+    "id": "muaythai",
+    "name": "Türkiye Muaythai Federasyonu",
+    "short": "TMF",
+    "cat": "Dövüş & Güç",
+    "color": "#9f1239",
+    "icon": "zap",
+    "url": "https://muaythai.gov.tr/"
+  },
+  {
+    "id": "wushu",
+    "name": "Türkiye Wushu Kung Fu Federasyonu",
+    "short": "TWKF",
+    "cat": "Dövüş & Güç",
+    "color": "#7e22ce",
+    "icon": "shield",
+    "url": "https://twkf.gov.tr/"
+  },
+  {
+    "id": "aticilik",
+    "name": "Türkiye Atıcılık Federasyonu",
+    "short": "TAF*",
+    "cat": "Diğer",
+    "color": "#475569",
+    "icon": "crosshair",
+    "url": "https://www.taf.gov.tr/"
+  },
+  {
+    "id": "pentatlon",
+    "name": "Türkiye Modern Pentatlon Federasyonu",
+    "short": "TMPF",
+    "cat": "Diğer",
+    "color": "#64748b",
+    "icon": "medal",
+    "url": "https://tmpf.org.tr/"
+  },
+  {
+    "id": "ragbi",
+    "name": "Türkiye Ragbi Federasyonu",
+    "short": "TRF",
+    "cat": "Diğer",
+    "color": "#15803d",
+    "icon": "trophy",
+    "url": "https://trf.gov.tr/"
+  },
+  {
+    "id": "kaykay",
+    "name": "Türkiye Kaykay Federasyonu",
+    "short": "TKayF",
+    "cat": "Diğer",
+    "color": "#d97706",
+    "icon": "compass",
+    "url": "https://kaykay.org.tr/"
+  },
+  {
+    "id": "bocce",
+    "name": "Türkiye Bocce Bowling ve Dart Federasyonu",
+    "short": "TBBDF",
+    "cat": "Diğer",
+    "color": "#b45309",
+    "icon": "target",
+    "url": "https://tbbdf.org.tr/"
+  },
+  {
+    "id": "bilardo",
+    "name": "Türkiye Bilardo Federasyonu",
+    "short": "TBF**",
+    "cat": "Diğer",
+    "color": "#166534",
+    "icon": "circle-dot",
+    "url": "https://www.bilardo.org.tr/"
+  },
+  {
+    "id": "satranc",
+    "name": "Türkiye Satranç Federasyonu",
+    "short": "TSF",
+    "cat": "Zihin & Yaygın",
+    "color": "#1e293b",
+    "icon": "crown",
+    "url": "https://www.tsf.org.tr/"
+  },
+  {
+    "id": "his",
+    "name": "Herkes İçin Spor Federasyonu",
+    "short": "HİS",
+    "cat": "Zihin & Yaygın",
+    "color": "#059669",
+    "icon": "heart",
+    "url": "https://www.his.gov.tr/"
+  },
+  {
+    "id": "tusf",
+    "name": "Türkiye Üniversite Sporları Federasyonu",
+    "short": "TÜSF",
+    "cat": "Zihin & Yaygın",
+    "color": "#4f46e5",
+    "icon": "graduation-cap",
+    "url": "https://www.tusf.org.tr/"
+  },
+  {
+    "id": "tbesf",
+    "name": "Türkiye Bedensel Engelliler Spor Federasyonu",
+    "short": "TBESF",
+    "cat": "Para Sporlar",
+    "color": "#0f766e",
+    "icon": "accessibility",
+    "url": "https://www.tbesf.org.tr/"
+  },
+  {
+    "id": "gesf",
+    "name": "Türkiye Görme Engelliler Spor Federasyonu",
+    "short": "GESF",
+    "cat": "Para Sporlar",
+    "color": "#0369a1",
+    "icon": "eye",
+    "url": "https://www.gesf.org.tr/"
+  },
+  {
+    "id": "tiesf",
+    "name": "Türkiye İşitme Engelliler Spor Federasyonu",
+    "short": "TİESF",
+    "cat": "Para Sporlar",
+    "color": "#6d28d9",
+    "icon": "ear",
+    "url": "https://www.sessizler.org.tr/"
+  },
+  {
+    "id": "tossfed",
+    "name": "Türkiye Özel Sporcular Spor Federasyonu",
+    "short": "TOSSFED",
+    "cat": "Para Sporlar",
+    "color": "#be185d",
+    "icon": "star",
+    "url": "https://www.tossfed.org.tr/"
+  }
+]

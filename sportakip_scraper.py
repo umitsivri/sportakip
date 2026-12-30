@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-SporTakip — Günlük Faaliyet Programı & Duyuru Kontrol Betiği (18 Federasyon)
+SporTakip — Günlük Faaliyet Programı & Duyuru Kontrol Betiği (42 Federasyon)
 
 Amaç:
 - Spor federasyonlarının faaliyet programı ve kurs/duyuru alt sayfalarını
@@ -35,7 +35,7 @@ DELAY_BETWEEN_SITES_SEC = 3.0
 STATE_FILE = Path("state.json")
 CHANGES_FILE = Path("changes.json")
 
-# İzlenecek federasyon alt sayfaları (18 federasyon)
+# İzlenecek federasyon alt sayfaları (42 federasyon)
 TARGETS = [
     {"id": "atletizm", "short": "TAF", "name": "Türkiye Atletizm Federasyonu", "kind": "program", "url": "https://taf.org.tr/ova_doc/faaliyet-takvimi/"},
     {"id": "yuzme", "short": "TYF", "name": "Türkiye Yüzme Federasyonu", "kind": "program", "url": "https://www.tyf.gov.tr/haber/2025-2026-sezonu-yuzme-faaliyet-takvimi-yayinda.html"},
@@ -64,6 +64,36 @@ TARGETS = [
     {"id": "eskrim", "short": "TEF", "name": "Türkiye Eskrim Federasyonu", "kind": "program", "url": "https://www.eskrim.org.tr/faaliyet-takvimi-40.html"},
     {"id": "badminton", "short": "TBadF", "name": "Türkiye Badminton Federasyonu", "kind": "program", "url": "https://www.badminton.org.tr/faaliyet-takvimi/"},
     {"id": "hentbol", "short": "THentF", "name": "Türkiye Hentbol Federasyonu", "kind": "program", "url": "https://arsiv.thf.org.tr/"},
+    # Su & Doğa Sporları
+    {"id": "yelken", "short": "TYelF", "name": "Türkiye Yelken Federasyonu", "kind": "program", "url": "https://www.tyf.org.tr/"},
+    {"id": "kurek", "short": "TKürek", "name": "Türkiye Kürek Federasyonu", "kind": "program", "url": "https://tkf.gov.tr/"},
+    {"id": "kano", "short": "TKano", "name": "Türkiye Kano Federasyonu", "kind": "program", "url": "https://kano.org.tr/"},
+    {"id": "sutopu", "short": "TSF*", "name": "Türkiye Sutopu Federasyonu", "kind": "program", "url": "https://sutopu.org.tr/"},
+    {"id": "triatlon", "short": "TTF*", "name": "Türkiye Triatlon Federasyonu", "kind": "program", "url": "https://www.triatlon.org.tr/"},
+    # Kış Sporları
+    {"id": "buzpateni", "short": "TBPF", "name": "Türkiye Buz Pateni Federasyonu", "kind": "program", "url": "https://www.buzpateni.org.tr/"},
+    {"id": "buzhokeyi", "short": "TBHF", "name": "Türkiye Buz Hokeyi Federasyonu", "kind": "program", "url": "https://www.tbhf.org.tr/"},
+    {"id": "curling", "short": "TCF*", "name": "Türkiye Curling Federasyonu", "kind": "program", "url": "https://www.curling.gov.tr/"},
+    # Dövüş & Güç
+    {"id": "kickboks", "short": "TKBF", "name": "Türkiye Kick Boks Federasyonu", "kind": "program", "url": "https://www.kickboks.gov.tr/"},
+    {"id": "muaythai", "short": "TMF", "name": "Türkiye Muaythai Federasyonu", "kind": "program", "url": "https://muaythai.gov.tr/"},
+    {"id": "wushu", "short": "TWKF", "name": "Türkiye Wushu Kung Fu Federasyonu", "kind": "program", "url": "https://twkf.gov.tr/"},
+    # Diğer Olimpik & Hedef / Takım
+    {"id": "aticilik", "short": "TAF*", "name": "Türkiye Atıcılık Federasyonu", "kind": "program", "url": "https://www.taf.gov.tr/"},
+    {"id": "pentatlon", "short": "TMPF", "name": "Türkiye Modern Pentatlon Federasyonu", "kind": "program", "url": "https://tmpf.org.tr/"},
+    {"id": "ragbi", "short": "TRF", "name": "Türkiye Ragbi Federasyonu", "kind": "program", "url": "https://trf.gov.tr/"},
+    {"id": "kaykay", "short": "TKayF", "name": "Türkiye Kaykay Federasyonu", "kind": "program", "url": "https://kaykay.org.tr/"},
+    {"id": "bocce", "short": "TBBDF", "name": "Türkiye Bocce Bowling ve Dart Federasyonu", "kind": "program", "url": "https://tbbdf.org.tr/"},
+    {"id": "bilardo", "short": "TBF**", "name": "Türkiye Bilardo Federasyonu", "kind": "program", "url": "https://www.bilardo.org.tr/"},
+    # Zihin, Yaygın & Eğitim
+    {"id": "satranc", "short": "TSF", "name": "Türkiye Satranç Federasyonu", "kind": "program", "url": "https://www.tsf.org.tr/"},
+    {"id": "his", "short": "HİS", "name": "Herkes İçin Spor Federasyonu", "kind": "program", "url": "https://www.his.gov.tr/"},
+    {"id": "tusf", "short": "TÜSF", "name": "Türkiye Üniversite Sporları Federasyonu", "kind": "program", "url": "https://www.tusf.org.tr/"},
+    # Para / Engelli Sporlar
+    {"id": "tbesf", "short": "TBESF", "name": "Türkiye Bedensel Engelliler Spor Federasyonu", "kind": "program", "url": "https://www.tbesf.org.tr/"},
+    {"id": "gesf", "short": "GESF", "name": "Türkiye Görme Engelliler Spor Federasyonu", "kind": "program", "url": "https://www.gesf.org.tr/"},
+    {"id": "tiesf", "short": "TİESF", "name": "Türkiye İşitme Engelliler Spor Federasyonu", "kind": "program", "url": "https://www.sessizler.org.tr/"},
+    {"id": "tossfed", "short": "TOSSFED", "name": "Türkiye Özel Sporcular Spor Federasyonu", "kind": "program", "url": "https://www.tossfed.org.tr/"},
 ]
 
 KEYWORDS_RE = re.compile(
