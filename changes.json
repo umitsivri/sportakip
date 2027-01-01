@@ -1,116 +1,276 @@
 {
-  "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-  "totalTargets": 70,
+  "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+  "totalTargets": 72,
   "newChanges": [
     {
       "fedId": "voleybol",
       "short": "TVF",
       "kind": "program",
       "changeType": "NEW_LINK",
-      "title": "TVF DUYURULAR Veteranlar Turnuvası Hakkında Duyuru 29 Aralık 2026",
-      "detailUrl": "https://tvf.org.tr/icerik/veteranlar-turnuvasi-hakkinda-duyuru1",
+      "title": "TVF DUYURULAR Üst Düzey-Altyapı Vize/Gelişim Telafi Semineri Duyurusu 31 Aralık 2026",
+      "detailUrl": "https://tvf.org.tr/icerik/ust-duzey-altyapi-vizegelisim-telafi-semineri-duyurusu",
       "isPdf": false,
-      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "voleybol",
+      "short": "TVF",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "HABERLER Haftanın Hakemleri Açıklandı 30 Aralık 2026",
+      "detailUrl": "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "voleybol",
+      "short": "TVF",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "Altyapı Milli Takımlar - Kadın U16 Kız Milli Takımımız Avrupa Şampiyonası Elemeleri İçin Ankara'da Kampa Girdi 30 Aralık 2026",
+      "detailUrl": "https://tvf.org.tr/icerik/u16-kiz-milli-takimimiz-avrupa-sampiyonasi-elemeleri-icin-ankarada-kampa-girdi",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
     },
     {
       "fedId": "voleybol",
       "short": "TVF",
       "kind": "duyuru",
       "changeType": "NEW_LINK",
-      "title": "Veteranlar Turnuvası Hakkında Duyuru 29 Aralık 2026",
-      "detailUrl": "https://tvf.org.tr/icerik/veteranlar-turnuvasi-hakkinda-duyuru1",
+      "title": "Üst Düzey-Altyapı Vize/Gelişim Telafi Semineri Duyurusu 31 Aralık 2026",
+      "detailUrl": "https://tvf.org.tr/icerik/ust-duzey-altyapi-vizegelisim-telafi-semineri-duyurusu",
       "isPdf": false,
-      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
     },
     {
-      "fedId": "judo",
-      "short": "TJF",
-      "kind": "duyuru",
-      "changeType": "NEW_LINK",
-      "title": "E-Turnuva",
-      "detailUrl": "https://turnuva.judo.org.tr",
-      "isPdf": false,
-      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
-    },
-    {
-      "fedId": "karate",
-      "short": "TKF",
+      "fedId": "gures",
+      "short": "TGF",
       "kind": "program",
       "changeType": "NEW_LINK",
-      "title": "Turnuvalar",
-      "detailUrl": "https://karate.gov.tr/turnuvalar.php",
+      "title": "02 Mar OKULLARARASI KÜÇÜKLER SR - GR GRUP MÜSABAKASI 2026-2027 Sezonu Ulusal GR-SR 02.03.2027 - 05.03.2027 ÇORUM, KÜTAHYA, NİĞDE, SİİRT",
+      "detailUrl": "https://tgf.tr/faaliyet-programi/273",
       "isPdf": false,
-      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
     },
     {
-      "fedId": "karate",
-      "short": "TKF",
-      "kind": "egitim",
+      "fedId": "gures",
+      "short": "TGF",
+      "kind": "program",
       "changeType": "NEW_LINK",
-      "title": "Turnuvalar",
-      "detailUrl": "https://karate.gov.tr/turnuvalar.php",
+      "title": "08 Mar U23 Avrupa Şampiyonası 2026-2027 Sezonu Uluslararası FS-GR-WW 08.03.2027 - 14.03.2027 BATUM GÜRCİSTAN",
+      "detailUrl": "https://tgf.tr/faaliyet-programi/62",
       "isPdf": false,
-      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
     },
     {
-      "fedId": "tenis",
-      "short": "TTenF",
-      "kind": "duyuru",
+      "fedId": "gures",
+      "short": "TGF",
+      "kind": "program",
       "changeType": "NEW_LINK",
-      "title": "Ulusal Turnuvalar",
-      "detailUrl": "https://www.ikort.com.tr/turnuvalar",
+      "title": "14 Mar U17 TÜRKİYE ŞAMPİYONASI 2026-2027 Sezonu Ulusal FS-GR-WW 14.03.2027 - 21.03.2027 -",
+      "detailUrl": "https://tgf.tr/faaliyet-programi/60",
       "isPdf": false,
-      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
     },
     {
-      "fedId": "tenis",
-      "short": "TTenF",
-      "kind": "duyuru",
+      "fedId": "gures",
+      "short": "TGF",
+      "kind": "program",
       "changeType": "NEW_LINK",
-      "title": "Uluslararası Turnuvalar",
-      "detailUrl": "https://www.ttf.org.tr/tr/uluslararasi-turnuvalar",
+      "title": "22 Mar U20 TÜRKİYE ŞAMPİYONASI 2026-2027 Sezonu Ulusal FS-GR-WW 22.03.2027 - 28.03.2027 -",
+      "detailUrl": "https://tgf.tr/faaliyet-programi/63",
       "isPdf": false,
-      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
     },
     {
-      "fedId": "tenis",
-      "short": "TTenF",
-      "kind": "duyuru",
+      "fedId": "gures",
+      "short": "TGF",
+      "kind": "program",
       "changeType": "NEW_LINK",
-      "title": "Padel Milli Takım Belirleme Turnuvası Padel Milli Takım Belirleme Turnuvası 25 Aralık 2026 Detaylar",
-      "detailUrl": "https://www.ttf.org.tr/tr/duyuru-detay/615",
+      "title": "23 Mar OKULLARARASI KÜÇÜKLER SR-GR TÜRKİYE ŞAMPİYONASI 2026-2027 Sezonu Ulusal GR - SR 23.03.2027 - 26.03.2027 SAMSUN",
+      "detailUrl": "https://tgf.tr/faaliyet-programi/267",
       "isPdf": false,
-      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
     },
     {
-      "fedId": "tenis",
-      "short": "TTenF",
-      "kind": "duyuru",
+      "fedId": "halter",
+      "short": "THF",
+      "kind": "program",
       "changeType": "NEW_LINK",
-      "title": "Türkiye Tenis Ligi Finalleri Altyapı Desteği 2026 Türkiye Tenis Ligi Finalleri'ne katılan kulüplerimizin 100 bin TL altyapı desteğinden faydalanması için aşağıd",
-      "detailUrl": "https://www.ttf.org.tr/tr/duyuru-detay/603",
+      "title": "31 Aralık 2026 TALAT ÜNLÜ’DEN KİLİS’TE ŞAMPİYONA ÖNCESİ ZİYARETLER… Haberi Oku",
+      "detailUrl": "https://www.halter.gov.tr/talat-unluden-kiliste-sampiyona-oncesi-ziyaretler/",
       "isPdf": false,
-      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
     },
     {
-      "fedId": "tenis",
-      "short": "TTenF",
-      "kind": "egitim",
+      "fedId": "eskrim",
+      "short": "TEF",
+      "kind": "program",
       "changeType": "NEW_LINK",
-      "title": "Ulusal Turnuvalar",
-      "detailUrl": "https://www.ikort.com.tr/turnuvalar",
+      "title": "» 2027 yılı Kulüp Vize İşlemleri hk.",
+      "detailUrl": "https://www.eskrim.org.tr/2027-yili-kulup-vize-islemleri-hk-2775.html",
       "isPdf": false,
-      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
     },
     {
-      "fedId": "tenis",
-      "short": "TTenF",
-      "kind": "egitim",
+      "fedId": "eskrim",
+      "short": "TEF",
+      "kind": "program",
       "changeType": "NEW_LINK",
-      "title": "Uluslararası Turnuvalar",
-      "detailUrl": "https://www.ttf.org.tr/tr/uluslararasi-turnuvalar",
+      "title": "» 2027 Yılı Antrenör Vize Başvuru İşlemleri Hk.",
+      "detailUrl": "https://www.eskrim.org.tr/2027-yili-antrenor-vize-basvuru-islemleri-hk-2777.html",
       "isPdf": false,
-      "detectedAt": "2026-12-30T09:51:11.238983+00:00"
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "eskrim",
+      "short": "TEF",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "» 2027 Yılı Sporcu Lisans, Vize ve Transfer İşlemleri Hk.",
+      "detailUrl": "https://www.eskrim.org.tr/2027-yili-sporcu-lisans-vize-ve-transfer-islemleri-hk-1148.html",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "kano",
+      "short": "TKano",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "Online işlemler Online Kano Lisans, vize, kulüp ve eğitim başvuruları Sisteme Giriş",
+      "detailUrl": "https://online.kano.org.tr/",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "triatlon",
+      "short": "TTF*",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "Duyurular",
+      "detailUrl": "https://www.triatlon.org.tr/2027-faaliyet-takvimi-yayinlandi-1587.html",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "ragbi",
+      "short": "TRF",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "KRİKET İL HAKEMLİĞİNE TERFİ KURSU (ÇEVRİM İÇİ)",
+      "detailUrl": "https://trf.gov.tr/?p=11341",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "ragbi",
+      "short": "TRF",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "KRİKET HAKEM VİZE TELAFİ SEMİNERİ",
+      "detailUrl": "https://trf.gov.tr/?p=11345",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "ragbi",
+      "short": "TRF",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "VİZE TELAFİ SEMİNERİ",
+      "detailUrl": "https://trf.gov.tr/?p=11343",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "his",
+      "short": "HİS",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "Kurs Takvimi",
+      "detailUrl": "https://www.his.gov.tr/kurs-takvimi",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "his",
+      "short": "HİS",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "Seminer Takvimi",
+      "detailUrl": "https://www.his.gov.tr/seminer-takvimi",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "tbesf",
+      "short": "TBESF",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "TEKERLEKLİ SANDALYE BASKETBOL HAKEM VE GÖZLEMCİ ATAMALARI",
+      "detailUrl": "https://www.tbesf.org.tr/tekerlekli-sandalye-basketbol-hakem-ve-gozlemci-atamalari-33",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "izcilik",
+      "short": "TİF",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "01 Oca 2027 YILI FAALİYET PROGRAMI 1 Ocak 2027",
+      "detailUrl": "https://www.tif.org.tr/duyurular/2027-yili-faaliyet-programi",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "havasporlari",
+      "short": "THSF",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "Devamını Oku",
+      "detailUrl": "https://thsf.org.tr/2027-faaliyet-programi-organizasyon-basvurulari-basladi/",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "binicilik",
+      "short": "TBF****",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "31 ARALIK 31 Aralık 2026 - Perşembe TBF DUYURU NO: 170/2026 2027 YILI ENGEL ATLAMA HAKEM GÜNCELLEME SEMİNERLERİ ARALIK 2026",
+      "detailUrl": "https://binicilik.org.tr/duyurular/tbf-duyuru-no-1702026-2027-yili-engel-atlama-hakem-guncelleme-seminerleri",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "binicilik",
+      "short": "TBF****",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "31 ARALIK 31 Aralık 2026 - Perşembe TBF DUYURU NO: 169/2026 2027 YILI FAALİYET ÜCRETLERİ HAKKINDA ARALIK 2026",
+      "detailUrl": "https://binicilik.org.tr/duyurular/tbf-duyuru-no-1692026-2027-yili-faaliyet-ucretleri-hakkinda",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "golf",
+      "short": "TGF*",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "2. Kademe Temel Antrenör Yetiştirme Kursu İstanbul’da Başladı Türkiye Golf Federasyonu’nun 2026 yılı faaliyet programında yer alan 2. Kademe Temel Antrenör Yeti",
+      "detailUrl": "https://www.tgf.org.tr/tr/haber/2-kademe-temel-antrenor-yetistirme-kursu-istanbul’da-basladi",
+      "isPdf": false,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
+    },
+    {
+      "fedId": "golf",
+      "short": "TGF*",
+      "kind": "program",
+      "changeType": "NEW_LINK",
+      "title": "2027 Yılı Ödemeleri",
+      "detailUrl": "https://www.tgf.org.tr/upload/2027-yili-ucretler-yazisi_8be356_duyuru.pdf",
+      "isPdf": true,
+      "detectedAt": "2027-01-01T13:51:50.915667+00:00"
     }
   ],
   "skipped": [
@@ -123,18 +283,23 @@
       "short": "TBF",
       "url": "https://www.tbf.org.tr/egitim-kurulu/haberler",
       "reason": "403 firewall - manuel takip"
+    },
+    {
+      "short": "TKBF",
+      "url": "https://www.kickboks.gov.tr/",
+      "reason": "403 firewall - manuel takip"
     }
   ],
   "errors": [
     {
-      "short": "TKBF",
-      "url": "https://www.kickboks.gov.tr/",
-      "error": "403 Client Error: Forbidden for url: https://www.kickboks.gov.tr/"
+      "short": "TAF",
+      "url": "https://taf.org.tr/ova_doc/faaliyet-takvimi/",
+      "error": "HTTPSConnectionPool(host='taf.org.tr', port=443): Max retries exceeded with url: /ova_doc/faaliyet-takvimi/ (Caused by NameResolutionError(\"HTTPSConnection(host='taf.org.tr', port=443): Failed to resolve 'taf.org.tr' ([Errno -5] No address associated with hostname)\"))"
     },
     {
       "short": "TMF",
       "url": "https://muaythai.gov.tr/",
-      "error": "522 Server Error: <none> for url: https://muaythai.gov.tr/"
+      "error": "500 Server Error: Internal Server Error for url: https://www.muaythai.gov.tr/"
     }
   ]
 }

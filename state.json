@@ -62,7 +62,7 @@
     ]
   },
   "yuzme:program:https://www.tyf.gov.tr/haber/2025-2026-sezonu-yuzme-faaliyet-takvimi-yayinda.html": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "877733f43c1a3c2a6a21d05cb2692277c0ce198294c36b8e80dcca05ae6d0bed",
     "linkCount": 25,
     "links": [
@@ -194,9 +194,9 @@
     ]
   },
   "voleybol:program:https://tvf.org.tr/milli-takim-faaliyet-programi": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "b874b61a911e44fb9a29986317ce0e0c830ffb69dd00c9767e5d19308c370305",
-    "linkCount": 44,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "777b41c52a506b4d50600904baae156877fbbd55993f4d55cce1e697f41164df",
+    "linkCount": 45,
     "links": [
       {
         "title": "İlgili Kişi Başvuru Formu",
@@ -404,26 +404,31 @@
         "isPdf": true
       },
       {
+        "title": "TVF DUYURULAR Üst Düzey-Altyapı Vize/Gelişim Telafi Semineri Duyurusu 31 Aralık 2026",
+        "detailUrl": "https://tvf.org.tr/icerik/ust-duzey-altyapi-vizegelisim-telafi-semineri-duyurusu",
+        "isPdf": false
+      },
+      {
+        "title": "HABERLER Haftanın Hakemleri Açıklandı 30 Aralık 2026",
+        "detailUrl": "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
+        "isPdf": false
+      },
+      {
+        "title": "Altyapı Milli Takımlar - Kadın U16 Kız Milli Takımımız Avrupa Şampiyonası Elemeleri İçin Ankara'da Kampa Girdi 30 Aralık 2026",
+        "detailUrl": "https://tvf.org.tr/icerik/u16-kiz-milli-takimimiz-avrupa-sampiyonasi-elemeleri-icin-ankarada-kampa-girdi",
+        "isPdf": false
+      },
+      {
         "title": "TVF DUYURULAR Veteranlar Turnuvası Hakkında Duyuru 29 Aralık 2026",
         "detailUrl": "https://tvf.org.tr/icerik/veteranlar-turnuvasi-hakkinda-duyuru1",
-        "isPdf": false
-      },
-      {
-        "title": "TVF DUYURULAR Birinci ve Üçüncü Kademe Antrenör Uygulama Eğitim Kursları Sakarya’da Yapıldı 28 Aralık 2026",
-        "detailUrl": "https://tvf.org.tr/icerik/birinci-ve-ucuncu-kademe-antrenor-uygulama-egitim-kurslari-sakaryada-yapildi",
-        "isPdf": false
-      },
-      {
-        "title": "GÜNCEL TVF Başkanı Üstündağ, Üst Klasman Hakem ve Gözlemci Ara Seminerine Katıldı 26 Aralık 2026",
-        "detailUrl": "https://tvf.org.tr/icerik/tvf-baskani-ustundag-ust-klasman-hakem-ve-gozlemci-ara-seminerine-katildi",
         "isPdf": false
       }
     ]
   },
   "voleybol:duyuru:https://tvf.org.tr/icerikler/duyurular": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "c8c327ef8d5b2a6d598ea779c64d46d5cf84ab240699801a8268b308b022cb9e",
-    "linkCount": 19,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "29f75b948774b310150f3161d63cb4876fc1399c685b3c45583fc7f575c8af0d",
+    "linkCount": 20,
     "links": [
       {
         "title": "İlgili Kişi Başvuru Formu",
@@ -476,6 +481,11 @@
         "isPdf": false
       },
       {
+        "title": "Üst Düzey-Altyapı Vize/Gelişim Telafi Semineri Duyurusu 31 Aralık 2026",
+        "detailUrl": "https://tvf.org.tr/icerik/ust-duzey-altyapi-vizegelisim-telafi-semineri-duyurusu",
+        "isPdf": false
+      },
+      {
         "title": "Veteranlar Turnuvası Hakkında Duyuru 29 Aralık 2026",
         "detailUrl": "https://tvf.org.tr/icerik/veteranlar-turnuvasi-hakkinda-duyuru1",
         "isPdf": false
@@ -523,9 +533,9 @@
     ]
   },
   "taekwondo:program:https://www.turkiyetaekwondofed.gov.tr/faaliyet-takvimi/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "bbdd4b99cd44eef4f0f7bda3ceee74aff6a96e628e2f29cc2143e7ff65f8007c",
-    "linkCount": 6,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "f00a52d9d9b78b2e2a7c00049d57fa28d5b1750783ce75ef4e9105db0e6474bd",
+    "linkCount": 5,
     "links": [
       {
         "title": "Faaliyet Takvimi",
@@ -548,11 +558,6 @@
         "isPdf": false
       },
       {
-        "title": "Son Haber · 28.12.2026 2027 Yılı Antrenör ve Hakem Gelişim / Vize Telafi Semineri",
-        "detailUrl": "https://www.turkiyetaekwondofed.gov.tr/2027-yili-antrenor-ve-hakem-gelisim-vize-telafi-semineri/",
-        "isPdf": false
-      },
-      {
         "title": "Kurs ve Seminer Duyuruları",
         "detailUrl": "https://www.turkiyetaekwondofed.gov.tr/kurs-ve-seminer-duyurulari",
         "isPdf": false
@@ -560,9 +565,9 @@
     ]
   },
   "gures:program:https://tgf.tr/faaliyet-programi": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "2fb43cb3218cafb79584026b66f035eba485248e61eb418b8d20eab04395106f",
-    "linkCount": 78,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "14458ccd25e35c87140fd3757bb1fc9d4e3bc831b5ffc1a6b3b17547c48a450f",
+    "linkCount": 83,
     "links": [
       {
         "title": "Faaliyet Programı",
@@ -953,11 +958,36 @@
         "title": "17 Şub OKULLARARASI GENÇLER B KADINLAR TÜRKİYE ŞAMPİYONASI 2026-2027 Sezonu Ulusal WW 17.02.2027 - 21.02.2027 DIYARBAKIR",
         "detailUrl": "https://tgf.tr/faaliyet-programi/271",
         "isPdf": false
+      },
+      {
+        "title": "02 Mar OKULLARARASI KÜÇÜKLER SR - GR GRUP MÜSABAKASI 2026-2027 Sezonu Ulusal GR-SR 02.03.2027 - 05.03.2027 ÇORUM, KÜTAHYA, NİĞDE, SİİRT",
+        "detailUrl": "https://tgf.tr/faaliyet-programi/273",
+        "isPdf": false
+      },
+      {
+        "title": "08 Mar U23 Avrupa Şampiyonası 2026-2027 Sezonu Uluslararası FS-GR-WW 08.03.2027 - 14.03.2027 BATUM GÜRCİSTAN",
+        "detailUrl": "https://tgf.tr/faaliyet-programi/62",
+        "isPdf": false
+      },
+      {
+        "title": "14 Mar U17 TÜRKİYE ŞAMPİYONASI 2026-2027 Sezonu Ulusal FS-GR-WW 14.03.2027 - 21.03.2027 -",
+        "detailUrl": "https://tgf.tr/faaliyet-programi/60",
+        "isPdf": false
+      },
+      {
+        "title": "22 Mar U20 TÜRKİYE ŞAMPİYONASI 2026-2027 Sezonu Ulusal FS-GR-WW 22.03.2027 - 28.03.2027 -",
+        "detailUrl": "https://tgf.tr/faaliyet-programi/63",
+        "isPdf": false
+      },
+      {
+        "title": "23 Mar OKULLARARASI KÜÇÜKLER SR-GR TÜRKİYE ŞAMPİYONASI 2026-2027 Sezonu Ulusal GR - SR 23.03.2027 - 26.03.2027 SAMSUN",
+        "detailUrl": "https://tgf.tr/faaliyet-programi/267",
+        "isPdf": false
       }
     ]
   },
   "judo:duyuru:https://judo.org.tr/duyurular": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "444c7051afdc584dee0bc31e3bc912f1d0eb950a4e8385f904f9cc5f7a8b4609",
     "linkCount": 100,
     "links": [
@@ -1464,7 +1494,7 @@
     ]
   },
   "karate:program:https://www.karate.gov.tr/faaliyetler.php": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "5926a5437f09409c238cca6f6c5eb8cea16975dc2ef3602a94c0eb3a23af09c6",
     "linkCount": 17,
     "links": [
@@ -1556,7 +1586,7 @@
     ]
   },
   "karate:egitim:https://karate.gov.tr/kurslar_takvim.php": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "34856a4048e1b3397f541b3328424c0d477bc8b29c3550a9c830f6dc4e180a49",
     "linkCount": 33,
     "links": [
@@ -1728,9 +1758,9 @@
     ]
   },
   "cimnastik:program:https://www.tcf.gov.tr/faaliyetler/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "6da82610500a3e09ae5413287003b5c7e1775a4c691a106aaed4a0697c126736",
-    "linkCount": 100,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "8d8e8bc40e4735b84107734d3984361f922de4daa3e7318f3dc689ac7541eac5",
+    "linkCount": 11,
     "links": [
       {
         "title": "Sıfırla",
@@ -1786,456 +1816,11 @@
         "title": "KURSLAR",
         "detailUrl": "https://www.tcf.gov.tr/kurslar/",
         "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/tcf-akademi-3-donem-ac-egitmen-egitimi/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/3-kademe-kidemli-egitmenlik-kursu-17/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-antrenorluk-kursu-54/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/3-kademe-kidemli-antrenorluk-kursu-31/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-198/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-197/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-500/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-499/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-497/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/ritmik-cimnastik-bireysel-sporcu-hazirlik-kampi-ve-test-musabakasi/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-498/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-496/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-196/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-495/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/artistik-cimnastik-genc-erkekler-milli-takim-hazirlik-kampi-3/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/ritmik-cimnastik-hakem-vize-semineri-2/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/aerobik-cimnastik-hakem-vize-semineri-2/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/artistik-cimnastik-kadin-hakem-vize-semineri-2/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/artistik-cimnastik-erkek-hakem-vize-semineri-2/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/parkur-hakem-vize-semineri-2/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/trampolin-cimnastik-hakem-vize-semineri-2/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/tra-minikler-kucukler-kulupler-tur-sam-2026/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-antrenorluk-kursu-62/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-493/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-492/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-494/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-491/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-antrenorluk-kursu-53/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-antrenorluk-kursu-61/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-490/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/artistik-cimnastik-genc-buyuk-kadinlar-hazirlik-kampi-2/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/pilates-gelisim-semineri-convention-15-17-aralik-2026-antalya-hafta-ici/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/pilates-gelisim-semineri-convention-18-20-aralik-2026-antalya-hafta-sonu/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/5-kademe-teknik-direktorluk-kursu-3/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/4-kademe-bas-antrenorluk-kursu-12/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-489/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-195/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-antrenorluk-kursu-52/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-486/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/5-kademe-teknik-direktorluk-kursu-2/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-487/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/4-kademe-bas-antrenorluk-kursu-11/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-485/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-484/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-antrenorluk-kursu-59/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-antrenorluk-kursu-60/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-488/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/pilates-gelisim-semineri-22-kasim-2026-online-1000-1300/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/antrenor-gelisim-semineri-antalya-13-14-aralik-2026/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/tcf-akademi-workshop/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/tcf-akademi-workshop-kadinlar/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/genel-cimnastik-hareket-egitimi-gelisim-semineri-15/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-483/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/4-kademe-bas-antrenorluk-kursu-9/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-481/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-480/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-194/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/3-kademe-kidemli-antrenorluk-kursu-29/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-482/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/4-kademe-bas-antrenorluk-kursu-10/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/3-kademe-kidemli-antrenorluk-kursu-30/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-193/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/5-kademe-teknik-direktor-egitimi-kursu-4/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/artistik-cimnastik-buyuk-erkekler-milli-takim-hazirlik-kampi-3/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-192/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-479/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-478/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/artistik-cimnastik-kadin-gencler-ve-prejunior-hazirlik-kampi/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-190/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-475/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-477/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-476/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-191/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-antrenorluk-kursu-51/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/3-kademe-kidemli-antrenorluk-kursu-28/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-189/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-188/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/artistik-cimnastik-kadinlar-yildiz-genc-hazirlik-kampi/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/akrobatik-cimnastik-federasyon-kupasi/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/motor-test-2026-ack/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/motor-test-2026-ace/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-474/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-187/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-472/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-473/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/26681/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-470/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-471/",
-        "isPdf": false
-      },
-      {
-        "title": "İncele",
-        "detailUrl": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-469/",
-        "isPdf": false
       }
     ]
   },
   "cimnastik:egitim:https://www.tcf.gov.tr/kurslar/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "8c0c58f2d10828b656f910aa53561246e520320fa93bbdfddeba206524f01891",
     "linkCount": 27,
     "links": [
@@ -2377,7 +1962,7 @@
     ]
   },
   "tenis:duyuru:https://www.ttf.org.tr/tr/duyurular/performans-duyurulari": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "3168f770aef41c40e5b9f891c80c23a0a8f24854731cc8d103efa194ba1ad4aa",
     "linkCount": 18,
     "links": [
@@ -2474,7 +2059,7 @@
     ]
   },
   "tenis:egitim:https://www.ttf.org.tr/tr/duyurular/antrenor-duyurulari": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "c784a0d048410cd268b54ac961922b12891de8a05ee608977f8a897ac804d6ae",
     "linkCount": 21,
     "links": [
@@ -2586,7 +2171,7 @@
     ]
   },
   "bisiklet:program:https://bisiklet.org.tr/2026-yili-faaliyet-takvimi-yayinlandi/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "f056dd628236bbbf3628c6b28405a1fbcd1cab788ea36026e463eee977e3e95a",
     "linkCount": 3,
     "links": [
@@ -2608,9 +2193,9 @@
     ]
   },
   "okculuk:program:https://www.okculuk.org.tr/faaliyet-programi/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "cf546b4d623600783fd4b16f689962390e7cfa837b3e0ca6735877e6d5ffbf86",
-    "linkCount": 23,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "c64294ac1b46ac0402426adb0bd0c5fac35c4b0d492c6502313cfeff635c3d2e",
+    "linkCount": 18,
     "links": [
       {
         "title": "Vizeli Hakemlerimiz",
@@ -2620,31 +2205,6 @@
       {
         "title": "Vizeli Antrenörlerimiz",
         "detailUrl": "https://www.okculuk.org.tr/federasyon/antrenorler/",
-        "isPdf": false
-      },
-      {
-        "title": "2026 Salon Türkiye Şampiyonası & Kış Ligi Yarışması",
-        "detailUrl": "https://www.okculuk.org.tr/yarisma/2026-salon-turkiye-sampiyonasi-kis-ligi-yarismasi/",
-        "isPdf": false
-      },
-      {
-        "title": "2026 Yeşilay Açık Hava Türkiye Şampiyonası (TSP3)",
-        "detailUrl": "https://www.okculuk.org.tr/yarisma/2026-yesilay-acik-hava-turkiye-sampiyonasi-tsp3/",
-        "isPdf": false
-      },
-      {
-        "title": "2026 Para Okçuluk Türkiye Şampiyonası (TSP-3)",
-        "detailUrl": "https://www.okculuk.org.tr/yarisma/2026-para-okculuk-turkiye-sampiyonasi-tsp-3/",
-        "isPdf": false
-      },
-      {
-        "title": "2026 U15&U13 Açık Hava Türkiye Şampiyonası",
-        "detailUrl": "https://www.okculuk.org.tr/yarisma/2026-u15u13-acik-hava-turkiye-sampiyonasi/",
-        "isPdf": false
-      },
-      {
-        "title": "2026 U21&U18 Açık Hava Türkiye Şampiyonası",
-        "detailUrl": "https://www.okculuk.org.tr/yarisma/2026-u21u18-acik-hava-turkiye-sampiyonasi/",
         "isPdf": false
       },
       {
@@ -2729,8 +2289,32 @@
       }
     ]
   },
+  "okculuk:program:https://lig.okculuk.org.tr/u15/": {
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "21eb9c9f30f1e46483643e123fb5d4b05e167f072f4e02d8b1149f15dcf8e6bb",
+    "linkCount": 1,
+    "links": [
+      {
+        "title": "Haberi Oku",
+        "detailUrl": "https://www.okculuk.org.tr/u15-u18-okculuk-ligi-2026-2027-sezonu-katilim-esaslari-yarisma-takvimi-ve-uygulama-kurallari-duyurusu/",
+        "isPdf": false
+      }
+    ]
+  },
+  "okculuk:program:https://lig.okculuk.org.tr/u18/": {
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "21eb9c9f30f1e46483643e123fb5d4b05e167f072f4e02d8b1149f15dcf8e6bb",
+    "linkCount": 1,
+    "links": [
+      {
+        "title": "Haberi Oku",
+        "detailUrl": "https://www.okculuk.org.tr/u15-u18-okculuk-ligi-2026-2027-sezonu-katilim-esaslari-yarisma-takvimi-ve-uygulama-kurallari-duyurusu/",
+        "isPdf": false
+      }
+    ]
+  },
   "masatenisi:program:https://tmtf.gov.tr/takvim": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "be1b276de7c61736412061935da46c1be9ab02d3d364acbe148db736bfd7eb0f",
     "linkCount": 100,
     "links": [
@@ -3237,7 +2821,7 @@
     ]
   },
   "masatenisi:duyuru:https://tmtf.gov.tr/yarismalar/faaliyet-programi": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "be1b276de7c61736412061935da46c1be9ab02d3d364acbe148db736bfd7eb0f",
     "linkCount": 100,
     "links": [
@@ -3744,9 +3328,9 @@
     ]
   },
   "halter:program:https://www.halter.gov.tr/turkiye-halter-federasyonu-2026-faaliyet-programi-duyurusu/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "9a381b1cd5437d194852ec8ad4561b84f51432dd56617d549d9c54e48f367933",
-    "linkCount": 11,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "79259844dddac5cacbc51a4883ad09e7cbba819890666ac5c169757709302c8d",
+    "linkCount": 12,
     "links": [
       {
         "title": "Antrenörler",
@@ -3761,6 +3345,11 @@
       {
         "title": "Hakem Duyuruları",
         "detailUrl": "https://www.halter.gov.tr/hakem-duyurulari/",
+        "isPdf": false
+      },
+      {
+        "title": "31 Aralık 2026 TALAT ÜNLÜ’DEN KİLİS’TE ŞAMPİYONA ÖNCESİ ZİYARETLER… Haberi Oku",
+        "detailUrl": "https://www.halter.gov.tr/talat-unluden-kiliste-sampiyona-oncesi-ziyaretler/",
         "isPdf": false
       },
       {
@@ -3806,21 +3395,21 @@
     ]
   },
   "boks:program:https://www.turkboks.gov.tr/faaliyet-takvimi/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "linkCount": 0,
     "links": []
   },
   "boks:duyuru:https://www.turkboks.gov.tr/category/duyuru/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "linkCount": 0,
     "links": []
   },
   "eskrim:program:https://www.eskrim.org.tr/faaliyet-takvimi-40.html": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "2275427678a8db9b00ab7a3bfbf9433166da9577eb73deaa2905f37f34f29e19",
-    "linkCount": 15,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "1ad792c8ceee2dc0c34188c91f8513c6c9325d212e0558b3da68fab1653242c4",
+    "linkCount": 18,
     "links": [
       {
         "title": "MERKEZ HAKEM KURULU",
@@ -3851,6 +3440,21 @@
         "title": "faaliyet takvimine buradan erişebilirsiniz.",
         "detailUrl": "https://www.eskrim.org.tr/resim/extra/Klasmanlar/26%20-%2027/Takvim/TEF%202026%20-%202027%20Sezonu%20Takvim_v6_29_12.pdf",
         "isPdf": true
+      },
+      {
+        "title": "» 2027 yılı Kulüp Vize İşlemleri hk.",
+        "detailUrl": "https://www.eskrim.org.tr/2027-yili-kulup-vize-islemleri-hk-2775.html",
+        "isPdf": false
+      },
+      {
+        "title": "» 2027 Yılı Antrenör Vize Başvuru İşlemleri Hk.",
+        "detailUrl": "https://www.eskrim.org.tr/2027-yili-antrenor-vize-basvuru-islemleri-hk-2777.html",
+        "isPdf": false
+      },
+      {
+        "title": "» 2027 Yılı Sporcu Lisans, Vize ve Transfer İşlemleri Hk.",
+        "detailUrl": "https://www.eskrim.org.tr/2027-yili-sporcu-lisans-vize-ve-transfer-islemleri-hk-1148.html",
+        "isPdf": false
       },
       {
         "title": "» 2027 Yılı Hakem Vize İşlemleri Hk.",
@@ -3900,7 +3504,7 @@
     ]
   },
   "badminton:program:https://www.badminton.org.tr/faaliyet-takvimi/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "0434108a9119b702cd9e6c55659c4d6e58acda592df0e89627fd2dce1b707992",
     "linkCount": 9,
     "links": [
@@ -3952,13 +3556,13 @@
     ]
   },
   "hentbol:program:https://arsiv.thf.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "linkCount": 0,
     "links": []
   },
   "yelken:program:https://www.tyf.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "da9a56721eaecc30d4358e10382d9bab472ddc053d5486ba199a95dd9cb9c06c",
     "linkCount": 100,
     "links": [
@@ -4465,7 +4069,7 @@
     ]
   },
   "kurek:program:https://tkf.gov.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "085a5bf92024b78fff5aaa2d4b6a429f1caa0d90b01ad7638991a77f397729bc",
     "linkCount": 10,
     "links": [
@@ -4522,8 +4126,8 @@
     ]
   },
   "kano:program:https://kano.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "a2c2a97a4c0804f177efaa19611eeb3251ec239174f27c76df18a5501616c9b7",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "25445a58478599e836fdab14f2f6ba0421765219171052d70c9acebaa9e77ea0",
     "linkCount": 19,
     "links": [
       {
@@ -4598,7 +4202,7 @@
       },
       {
         "title": "Online işlemler Online Kano Lisans, vize, kulüp ve eğitim başvuruları Sisteme Giriş",
-        "detailUrl": "https://onlinekano.org.tr/",
+        "detailUrl": "https://online.kano.org.tr/",
         "isPdf": false
       },
       {
@@ -4624,8 +4228,8 @@
     ]
   },
   "sutopu:program:https://sutopu.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "13734e3acae312864059e08cfc7c8c047237ebb0ab43830688b68996dac9e67f",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "6388f2fd9d8647459be08664972bef017b493d8c344dc174b701a07e1163c5f4",
     "linkCount": 11,
     "links": [
       {
@@ -4674,7 +4278,7 @@
         "isPdf": false
       },
       {
-        "title": "ADAY HAKEM YETİŞTİRME KURS SONUÇLARI 2 ay önce",
+        "title": "ADAY HAKEM YETİŞTİRME KURS SONUÇLARI 3 ay önce",
         "detailUrl": "https://sutopu.org.tr/wordpress/2026/10/16/aday-hakem-yetistirme-kurs-sonuclari-2/",
         "isPdf": false
       },
@@ -4686,9 +4290,9 @@
     ]
   },
   "triatlon:program:https://www.triatlon.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "e37390c415fd60b6cc4ccf2d4e2861d0519eb278069a0c81edac80fbf398e5f9",
-    "linkCount": 13,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "4d544ca07c1e9eb040a2b4de5b920547aa23fbfaab7ce58d54288dcb1f7be903",
+    "linkCount": 14,
     "links": [
       {
         "title": "FAALİYET TAKVİMİ",
@@ -4732,6 +4336,11 @@
       },
       {
         "title": "Duyurular",
+        "detailUrl": "https://www.triatlon.org.tr/2027-faaliyet-takvimi-yayinlandi-1587.html",
+        "isPdf": false
+      },
+      {
+        "title": "Duyurular",
         "detailUrl": "https://www.triatlon.org.tr/hakem-seminer-programi-aciklandi-1585.html",
         "isPdf": false
       },
@@ -4758,9 +4367,9 @@
     ]
   },
   "buzpateni:program:https://www.buzpateni.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "50f99985e92aebd4fad56fcdbe56a6a34f3572c7867485eadb2c661fbe7d1475",
-    "linkCount": 18,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "0b6c57773c854c498867f49a54c54dd78bfa45bfbb4b77c67598cd7d84d7997b",
+    "linkCount": 16,
     "links": [
       {
         "title": "Faaliyet Programı",
@@ -4803,16 +4412,6 @@
         "isPdf": false
       },
       {
-        "title": "2026 - 2027 Sezonu Short Track Hakem Gelişim Semineri",
-        "detailUrl": "https://www.buzpateni.org.tr/haber-detay/2026-2027-sezonu-short-track-hakem-gelisim-semineri-11",
-        "isPdf": false
-      },
-      {
-        "title": "2026/3 Antrenör Temel Eğitim Sınavı",
-        "detailUrl": "https://www.buzpateni.org.tr/haber-detay/20263-antrenor-temel-egitim-sinavi-32",
-        "isPdf": false
-      },
-      {
         "title": "Senkronize Buz Pateni Türkiye Şampiyonası",
         "detailUrl": "https://www.buzpateni.org.tr/haber-detay/senkronize-buz-pateni-turkiye-sampiyonasi-12fsfd",
         "isPdf": false
@@ -4823,13 +4422,13 @@
         "isPdf": false
       },
       {
-        "title": "2026/2 Antrenör Temel Eğitim Sınavı",
-        "detailUrl": "https://www.buzpateni.org.tr/haber-detay/20262-antrenor-temel-egitim-sinavi-32",
+        "title": "2026/3 Antrenör Temel Eğitim Sınavı",
+        "detailUrl": "https://www.buzpateni.org.tr/haber-detay/20263-antrenor-temel-egitim-sinavi-32",
         "isPdf": false
       },
       {
-        "title": "SENKRONİZE BUZ PATENİ 1.KADEME ANTRENÖR UYGULAMA EĞİTİMİ...",
-        "detailUrl": "https://www.buzpateni.org.tr/haber-detay/senkronize-buz-pateni-1kademe-antrenor-uygulama-egitimi-32558",
+        "title": "2026/2 Antrenör Temel Eğitim Sınavı",
+        "detailUrl": "https://www.buzpateni.org.tr/haber-detay/20262-antrenor-temel-egitim-sinavi-32",
         "isPdf": false
       },
       {
@@ -4848,26 +4447,26 @@
         "isPdf": false
       },
       {
-        "title": "Junior Grand Prix Seçme Yarışması / ANKARA",
-        "detailUrl": "https://www.buzpateni.org.tr/haber-detay/junior-grand-prix-secme-yarismasi-ankara-13",
+        "title": "SENKRONİZE BUZ PATENİ 1.KADEME ANTRENÖR UYGULAMA EĞİTİMİ...",
+        "detailUrl": "https://www.buzpateni.org.tr/haber-detay/senkronize-buz-pateni-1kademe-antrenor-uygulama-egitimi-32558",
         "isPdf": false
       }
     ]
   },
   "buzhokeyi:program:https://www.tbhf.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "linkCount": 0,
     "links": []
   },
   "curling:program:https://www.curling.gov.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "linkCount": 0,
     "links": []
   },
   "wushu:program:https://twkf.gov.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "7b5a864f07776827ae293a098701442fc18fd31af5fdf051071524d667ddb390",
     "linkCount": 9,
     "links": [
@@ -4919,7 +4518,7 @@
     ]
   },
   "aticilik:program:https://www.taf.gov.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "9d8a392ec3b5cda6165f5712eaa2276f92e49a89274f345f80cbe1c148f860d5",
     "linkCount": 9,
     "links": [
@@ -4971,7 +4570,7 @@
     ]
   },
   "pentatlon:program:https://tmpf.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "14c3f9970acc684b560bd3137dc15e719672e027a6cb5273107ea948819e1557",
     "linkCount": 13,
     "links": [
@@ -5043,9 +4642,9 @@
     ]
   },
   "ragbi:program:https://trf.gov.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "bc7b1bdaaf81dbd50c5d5e192ff4c07d53723856a867956d6a442c7624f6c9c9",
-    "linkCount": 43,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "7f6e4ee8a28a62033812bfc90d0309a10a550d1e0a52448957ea0b2663187670",
+    "linkCount": 45,
     "links": [
       {
         "title": "2026 Yılı Faaliyet Takvimi",
@@ -5123,6 +4722,16 @@
         "isPdf": false
       },
       {
+        "title": "KRİKET İL HAKEMLİĞİNE TERFİ KURSU (ÇEVRİM İÇİ)",
+        "detailUrl": "https://trf.gov.tr/?p=11341",
+        "isPdf": false
+      },
+      {
+        "title": "KRİKET HAKEM VİZE TELAFİ SEMİNERİ",
+        "detailUrl": "https://trf.gov.tr/?p=11345",
+        "isPdf": false
+      },
+      {
         "title": "RAGBİ OLİMPİK SEÇMEYE KATILACAK SPORCULAR LİSTESİ",
         "detailUrl": "https://trf.gov.tr/?p=11311",
         "isPdf": false
@@ -5145,21 +4754,6 @@
       {
         "title": "TÜRKİYE RAGBİ FEDERASYONU WORLD RUGBY LEVEL1 ANTRENÖRLÜK BAŞVURU İLANI",
         "detailUrl": "https://trf.gov.tr/?p=11266",
-        "isPdf": false
-      },
-      {
-        "title": "KORUMALI FUTBOL HAKEM VİZE SEMİNERİ (ÇEVRİM İÇİ)",
-        "detailUrl": "https://trf.gov.tr/?p=11263",
-        "isPdf": false
-      },
-      {
-        "title": "SOFTBOL HAKEM VİZE SEMİNERİ (ÇEVRİM İÇİ)",
-        "detailUrl": "https://trf.gov.tr/?p=11259",
-        "isPdf": false
-      },
-      {
-        "title": "BEYZBOL HAKEM VİZE SEMİNERİ (ÇEVRİM İÇİ)",
-        "detailUrl": "https://trf.gov.tr/?p=11247",
         "isPdf": false
       },
       {
@@ -5193,6 +4787,11 @@
         "isPdf": false
       },
       {
+        "title": "BEYZBOL HAKEM VİZE SEMİNERİ (ÇEVRİM İÇİ)",
+        "detailUrl": "https://trf.gov.tr/?p=11247",
+        "isPdf": false
+      },
+      {
         "title": "Beyzbol Aday Hakem Kursu Başvuruları Başladı",
         "detailUrl": "https://trf.gov.tr/?p=11119",
         "isPdf": false
@@ -5203,8 +4802,18 @@
         "isPdf": false
       },
       {
+        "title": "KORUMALI FUTBOL HAKEM VİZE SEMİNERİ (ÇEVRİM İÇİ)",
+        "detailUrl": "https://trf.gov.tr/?p=11263",
+        "isPdf": false
+      },
+      {
         "title": "Korumalı Futbol İl Hakem Kursu Başvuruları Başlıyor",
         "detailUrl": "https://trf.gov.tr/?p=11127",
+        "isPdf": false
+      },
+      {
+        "title": "SOFTBOL HAKEM VİZE SEMİNERİ (ÇEVRİM İÇİ)",
+        "detailUrl": "https://trf.gov.tr/?p=11259",
         "isPdf": false
       },
       {
@@ -5215,11 +4824,6 @@
       {
         "title": "KRİKET HAKEM VİZE SEMİNERİ (ÇEVRİM İÇİ)",
         "detailUrl": "https://trf.gov.tr/?p=11243",
-        "isPdf": false
-      },
-      {
-        "title": "ICC Level 1 Kriket Antrenörlük Kursu Başvuruları Başladı",
-        "detailUrl": "https://trf.gov.tr/?p=11133",
         "isPdf": false
       },
       {
@@ -5258,6 +4862,11 @@
         "isPdf": false
       },
       {
+        "title": "VİZE TELAFİ SEMİNERİ",
+        "detailUrl": "https://trf.gov.tr/?p=11343",
+        "isPdf": false
+      },
+      {
         "title": "2026-wada-yasaklilar-listesi.pdf",
         "detailUrl": "https://trf.gov.tr/wp-content/uploads/2026/11/2026-wada-yasaklilar-listesi.pdf",
         "isPdf": true
@@ -5265,7 +4874,7 @@
     ]
   },
   "kaykay:program:https://kaykay.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "b40b271b3cd773b21b0aa0104a96c15d220b4bd535c202d911a3c5e54441288b",
     "linkCount": 8,
     "links": [
@@ -5312,9 +4921,9 @@
     ]
   },
   "bocce:program:https://tbbdf.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "19a88fea55f06770bccb0200681a3ef8341770a0e2bb5b20b1dbbb07228df4ad",
-    "linkCount": 34,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "5434acc952856ef6f79e6fa7d13007f724923167edfd668c732fa5b17ca2411f",
+    "linkCount": 33,
     "links": [
       {
         "title": "2026 Faaliyet Programı",
@@ -5480,16 +5089,11 @@
         "title": "Kocaeli'de Boccia 3. Kademe Kıdemli...",
         "detailUrl": "https://tbbdf.org.tr/kocaelide-boccia-3-kademe-kidemli-antrenor-uygulama-egitimi-yapilacak",
         "isPdf": false
-      },
-      {
-        "title": "Kocaeli'de Boccia 2. Kademe Temel...",
-        "detailUrl": "https://tbbdf.org.tr/kocaelide-boccia-2-kademe-temel-antrenor-uygulama-egitimi-yapilacak",
-        "isPdf": false
       }
     ]
   },
   "bilardo:program:https://www.bilardo.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "28ea41b0793efdf158e36ea0fb2c15f7cefbbb6935cf08b46085b1f8ff57a976",
     "linkCount": 22,
     "links": [
@@ -5606,9 +5210,9 @@
     ]
   },
   "satranc:program:https://www.tsf.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "67ca4b60b4fa1a50acd4abf97de5809323482e6a0d4d263861e58e84b315456c",
-    "linkCount": 12,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "f303c433860dcb3b9980692c682bf941f2850d9669ff551fe1d723089839a81c",
+    "linkCount": 10,
     "links": [
       {
         "title": "Haberi oku",
@@ -5618,16 +5222,6 @@
       {
         "title": "Haberi oku",
         "detailUrl": "https://www.tsf.org.tr/haber/duenya-yildirim-satranc-sampiyonasi-basladi",
-        "isPdf": false
-      },
-      {
-        "title": "Haberi oku",
-        "detailUrl": "https://www.tsf.org.tr/haber/ediz-den-duenya-hizli-satranc-sampiyonasi-nda-16-ncilik",
-        "isPdf": false
-      },
-      {
-        "title": "Turnuva sitesi",
-        "detailUrl": "https://worldrapidandblitz.fide.com/",
         "isPdf": false
       },
       {
@@ -5673,9 +5267,9 @@
     ]
   },
   "his:program:https://www.his.gov.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "b2152f77f3774447658dec7c93a52bfee44dce1d44ade9191e9be3540fdccfb0",
-    "linkCount": 9,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "1535f95c46d3442b8ce6cf7f61af19d3b61990607c3158cd84a4bb940941b83d",
+    "linkCount": 7,
     "links": [
       {
         "title": "Projeler ve Faaliyetler",
@@ -5684,7 +5278,12 @@
       },
       {
         "title": "Kurs Takvimi",
-        "detailUrl": "https://www.his.gov.tr/ocak-2027-kurs-takvimi",
+        "detailUrl": "https://www.his.gov.tr/kurs-takvimi",
+        "isPdf": false
+      },
+      {
+        "title": "Seminer Takvimi",
+        "detailUrl": "https://www.his.gov.tr/seminer-takvimi",
         "isPdf": false
       },
       {
@@ -5703,21 +5302,6 @@
         "isPdf": false
       },
       {
-        "title": "Eskişehir – 1. Kademe Yoga Yar... 31 Aralık 2026 ESKİŞEHİR",
-        "detailUrl": "https://www.his.gov.tr/eskisehir-1-kademe-yoga-yardimci-egitmenlik-kursu-18-22-ocak-2027",
-        "isPdf": false
-      },
-      {
-        "title": "Elazığ – 1. Kademe Yoga Yardım... 31 Aralık 2026 ELAZIĞ",
-        "detailUrl": "https://www.his.gov.tr/elazig-1-kademe-yoga-yardimci-egitmenlik-kursu-18-22-ocak-2027",
-        "isPdf": false
-      },
-      {
-        "title": "Yozgat – 1. Kademe Wellness Ya... 31 Aralık 2026 YOZGAT",
-        "detailUrl": "https://www.his.gov.tr/yozgat-1-kademe-wellness-yardimci-egitmenlik-kursu-18-22-ocak-2027",
-        "isPdf": false
-      },
-      {
         "title": "11 Mayıs 2026, Pazartesi ANTRENÖR TEMEL EĞİTİM 2026/2 DÖNEMİ BAŞLIYOR!",
         "detailUrl": "https://www.his.gov.tr/antrenor-temel-egitim-2026-2-donemi-basliyor",
         "isPdf": false
@@ -5725,7 +5309,7 @@
     ]
   },
   "tusf:program:https://www.tusf.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "2bd95c92e75cbe8482f0aa837c857ba5a85491a92ec2ef0d22772ae8519e7472",
     "linkCount": 19,
     "links": [
@@ -5827,8 +5411,8 @@
     ]
   },
   "tbesf:program:https://www.tbesf.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "3b1fcbd4544c5dd00953f548b82e47aa957f1c7f93b5d5a10c647a475d035ad5",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "d61cea0f42c7963e6fb86dc1cc12cac8e6e921bc8e654531a948e94aa579f150",
     "linkCount": 22,
     "links": [
       {
@@ -5869,6 +5453,11 @@
       {
         "title": "GOLDEN NATIONS LEAGUE MEN' de Görev yapacak hakemimize başarılar diliyoruz.",
         "detailUrl": "https://www.tbesf.org.tr/golden-nations-league-men-de-gorev-yapacak-hakemimize-basari",
+        "isPdf": false
+      },
+      {
+        "title": "TEKERLEKLİ SANDALYE BASKETBOL HAKEM VE GÖZLEMCİ ATAMALARI",
+        "detailUrl": "https://www.tbesf.org.tr/tekerlekli-sandalye-basketbol-hakem-ve-gozlemci-atamalari-33",
         "isPdf": false
       },
       {
@@ -5935,24 +5524,19 @@
         "title": "TEKERLEKLİ SANDALYE BASKETBOL HAKEM VE GÖZLEMCİ ATAMALARI",
         "detailUrl": "https://www.tbesf.org.tr/tekerlekli-sandalye-basketbol-hakem-ve-gozlemci-atamalari-25",
         "isPdf": false
-      },
-      {
-        "title": "2028 YILI TAHMİNİ FAALİYET PROGRAMI",
-        "detailUrl": "https://www.tbesf.org.tr/2028-yili-tahmini-faaliyet-programi",
-        "isPdf": false
       }
     ]
   },
   "gesf:program:https://www.gesf.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "linkCount": 0,
     "links": []
   },
   "tiesf:program:https://tiesf.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "080f3d3e451af8dec12a8e80b92c7c30010702c0ae21e596df0b0cd8b2693231",
-    "linkCount": 6,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "9df971105268bd57594d22141655873cb1bdeb456100d0194e17717c87649bdd",
+    "linkCount": 5,
     "links": [
       {
         "title": "Uluslararası Faaliyetler",
@@ -5975,11 +5559,6 @@
         "isPdf": false
       },
       {
-        "title": "İşitme Engelliler Futbol 1. ve 5. Kademe Antrenörlük Kursu - Kursiyer Listesi Devamını oku",
-        "detailUrl": "https://tiesf.org.tr/haberlerimiz/isitme-engelliler-futbol-1-ve-5-kademe-antrenorluk-kursu-kursiyer-listesi",
-        "isPdf": false
-      },
-      {
         "title": "03 Stratejik Planı",
         "detailUrl": "https://cdn.tiesf.org.tr/uploads/pdf/TIESF-2026-2028-Stratejik-Plani.pdf",
         "isPdf": true
@@ -5987,7 +5566,7 @@
     ]
   },
   "tossfed:program:https://tossfed.gov.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "8b1f5a0afd0d92a4f9bcef76c651d131ed33cf90596be5efab0d5a2c7b44160d",
     "linkCount": 26,
     "links": [
@@ -6124,13 +5703,13 @@
     ]
   },
   "dagcilik:program:https://tdf.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "linkCount": 0,
     "links": []
   },
   "oryantiring:program:https://www.oryantiring.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "27c8961ffaf844a47e71e526ab941efeff4c90c422bee60e14294c733071a5f2",
     "linkCount": 3,
     "links": [
@@ -6152,9 +5731,9 @@
     ]
   },
   "tssf:program:https://www.tssf.gov.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "d4845a67cb3c8a307393ae02cd8d6a4b5d1febfa89f676054b03e42afb21765e",
-    "linkCount": 30,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "b4a2315dba64aa081c11a30e3dc6beb82b8f6c68874d78ad560c397154a22041",
+    "linkCount": 29,
     "links": [
       {
         "title": "KVK Politikamız",
@@ -6237,11 +5816,6 @@
         "isPdf": false
       },
       {
-        "title": "CMAS 2027 Yılı İçin Yeni Zorunlu Dopingle Mücadele Eğitim Gereklilikleri Duyurusu",
-        "detailUrl": "https://www.tssf.gov.tr/cmas-2027-yili-icin-yeni-zorunlu-dopingle-mucadele-egitim-gereklilikleri-duyurusu/",
-        "isPdf": false
-      },
-      {
         "title": "10–13 Aralık 2026 İzmir Aday Hakem Kursu Duyurusu",
         "detailUrl": "https://www.tssf.gov.tr/10-13-aralik-2026-izmir-aday-hakem-kursu-duyurusu/",
         "isPdf": false
@@ -6309,13 +5883,18 @@
     ]
   },
   "izcilik:program:https://www.tif.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "c5f4d30a8b3f004a22921b88a04eb82af3b5241027e0cbd3ba7226bd6ca0ff90",
-    "linkCount": 5,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "e562b2e1f1d7c2cab31a8bcdb864c25d6e2a84e1286944dd811a539a236c5d4b",
+    "linkCount": 6,
     "links": [
       {
         "title": "Eğitimler",
         "detailUrl": "https://www.tif.org.tr/kurslar",
+        "isPdf": false
+      },
+      {
+        "title": "01 Oca 2027 YILI FAALİYET PROGRAMI 1 Ocak 2027",
+        "detailUrl": "https://www.tif.org.tr/duyurular/2027-yili-faaliyet-programi",
         "isPdf": false
       },
       {
@@ -6341,8 +5920,8 @@
     ]
   },
   "havasporlari:program:https://thsf.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "7e32dbe2d3fdb201bf71b4a72ac137592c56182214fc9f7eb351cb451134f390",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "6cfdf2b788e4fc3b212a850d8e80b6b0a242abd4f37e54d0043911c1897267b0",
     "linkCount": 81,
     "links": [
       {
@@ -6353,6 +5932,11 @@
       {
         "title": "Eğitimler",
         "detailUrl": "https://thsf.org.tr/egitimler/",
+        "isPdf": false
+      },
+      {
+        "title": "Devamını Oku",
+        "detailUrl": "https://thsf.org.tr/2027-faaliyet-programi-organizasyon-basvurulari-basladi/",
         "isPdf": false
       },
       {
@@ -6368,11 +5952,6 @@
       {
         "title": "Devamını Oku",
         "detailUrl": "https://thsf.org.tr/iha-aday-hakem-kursu-ankarada-duzenlenecek/",
-        "isPdf": false
-      },
-      {
-        "title": "Devamını Oku",
-        "detailUrl": "https://thsf.org.tr/turkiye-yesilay-paramotor-slalom-sampiyonasi-kizkalesinde-duzenlenecek/",
         "isPdf": false
       },
       {
@@ -6753,7 +6332,7 @@
     ]
   },
   "kayak:program:https://tkf.org.tr/tr/duyurular": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "e6fe387b6cb17bb70b38d255344974e77992da3c7391e11eba36dc427a1f1de3",
     "linkCount": 18,
     "links": [
@@ -6850,7 +6429,7 @@
     ]
   },
   "tvgfbf:program:https://tvgfbf.gov.tr/duyurular": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "9c4178a99448cfb85c3379dc7b79ec7856314605c2989d28db2d780ff2eac132",
     "linkCount": 100,
     "links": [
@@ -7357,7 +6936,7 @@
     ]
   },
   "atlispor:program:https://www.tgasdf.gov.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "c902573549c728cd49cc77676bad6a2062b386ad38fd4c795cd36b3e8ca789d3",
     "linkCount": 22,
     "links": [
@@ -7474,9 +7053,9 @@
     ]
   },
   "gelenekselgures:program:https://tggf.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "2b81331b4b93756f6c71e230a59b7cf993fe9547097745f83c2036cec9a437cc",
-    "linkCount": 18,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "1b518eeafc402747584d2f2abda343beab63b42d8d7278dbee94a6d8c9661cc2",
+    "linkCount": 17,
     "links": [
       {
         "title": "Federasyon Logosu",
@@ -7559,11 +7138,6 @@
         "isPdf": false
       },
       {
-        "title": "16 Kasım 2026",
-        "detailUrl": "https://tggf.org.tr/yesilay-minik-kadinlar-ve-erkekler-kusak-guresi-turkiye-sampiyonasi-yozgatta-sona-erdi/",
-        "isPdf": false
-      },
-      {
         "title": "22 Eylül 2026",
         "detailUrl": "https://tggf.org.tr/yagli-gures-cumhurbaskanligi-kupasi-programi/",
         "isPdf": false
@@ -7571,7 +7145,7 @@
     ]
   },
   "gsdf:program:https://gsdf.gov.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "ccbced38d8ff215f6c867b950d0b42eebb3543b90e3c65416b7eb0d3b2028bd8",
     "linkCount": 37,
     "links": [
@@ -7763,7 +7337,7 @@
     ]
   },
   "tgtof:program:https://tgtof.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "c24f189240f233dcd95a3edca97f1baf72baabdadaa31e3e460584d317b4b8d3",
     "linkCount": 9,
     "links": [
@@ -7815,7 +7389,7 @@
     ]
   },
   "halkoyunlari:program:https://www.thof.gov.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "f1a214b24f722ea4c67d3ef69612d92940434ba2fda524156221ac47a25d147d",
     "linkCount": 2,
     "links": [
@@ -7832,13 +7406,13 @@
     ]
   },
   "bric:program:https://tbricfed.org.tr/takvim": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "linkCount": 0,
     "links": []
   },
   "espor:program:https://tesfed.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "190f5761b2f684abd3d7e492f002a24541f3c49e38180a1077071fe76751b95e",
     "linkCount": 1,
     "links": [
@@ -7850,7 +7424,7 @@
     ]
   },
   "dans:program:https://www.tdsf.org.tr/faaliyet-takvimi": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "8331c57f2683e883456e2f2ec7c4dced733b75fe96237d31d999b0bda9cd9e5c",
     "linkCount": 15,
     "links": [
@@ -7932,9 +7506,9 @@
     ]
   },
   "binicilik:program:https://binicilik.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "2dafef39565f5f068a9d9eb2aa0a7c1a50230b96941e4979899fff6b7fb1dfe6",
-    "linkCount": 26,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "cb3aa0bbd560c532f003fde3a4748cbc8bff82e2de2d71901de7668b3111390b",
+    "linkCount": 27,
     "links": [
       {
         "title": "Merkez Hakem Kurulu",
@@ -8037,6 +7611,16 @@
         "isPdf": false
       },
       {
+        "title": "31 ARALIK 31 Aralık 2026 - Perşembe TBF DUYURU NO: 170/2026 2027 YILI ENGEL ATLAMA HAKEM GÜNCELLEME SEMİNERLERİ ARALIK 2026",
+        "detailUrl": "https://binicilik.org.tr/duyurular/tbf-duyuru-no-1702026-2027-yili-engel-atlama-hakem-guncelleme-seminerleri",
+        "isPdf": false
+      },
+      {
+        "title": "31 ARALIK 31 Aralık 2026 - Perşembe TBF DUYURU NO: 169/2026 2027 YILI FAALİYET ÜCRETLERİ HAKKINDA ARALIK 2026",
+        "detailUrl": "https://binicilik.org.tr/duyurular/tbf-duyuru-no-1692026-2027-yili-faaliyet-ucretleri-hakkinda",
+        "isPdf": false
+      },
+      {
         "title": "15 ARALIK 15 Aralık 2026 - Salı TBF DUYURU NO: 164/2026 2027 YILI SAHA TASARIMCISI GÜNCELLEME SEMİNERİ ARALIK 2026",
         "detailUrl": "https://binicilik.org.tr/duyurular/tbf-duyuru-no-1642026-2027-yili-saha-tasarimcisi-guncelleme-semineri",
         "isPdf": false
@@ -8044,11 +7628,6 @@
       {
         "title": "10 ARALIK 10 Aralık 2026 - Perşembe TBF DUYURU NO: 163/2026 İSTANBUL 3. KADEME ANTRENÖR UYGULAMA EĞİTİM KURSU ARALIK 2026",
         "detailUrl": "https://binicilik.org.tr/duyurular/tbf-duyuru-no-1632026-istanbul-3-kademe-antrenor-uygulama-egitim-kursu",
-        "isPdf": false
-      },
-      {
-        "title": "03 ARALIK 3 Aralık 2026 - Perşembe TBF DUYURU NO: 161/2026 ANKARA 2. KADEME ANTRENÖR UYGULAMA EĞİTİM KURSU ARALIK 2026",
-        "detailUrl": "https://binicilik.org.tr/duyurular/tbf-duyuru-no-1612026-ankara-2-kademe-antrenor-uygulama-egitim-kursu",
         "isPdf": false
       },
       {
@@ -8062,16 +7641,16 @@
         "isPdf": false
       },
       {
-        "title": "2026 Faaliyet Listesi",
+        "title": "2027 Faaliyet Listesi",
         "detailUrl": "https://binicilik.org.tr/faaliyetler/liste",
         "isPdf": false
       }
     ]
   },
   "golf:program:https://www.tgf.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
-    "signature": "0edaae38c9290a2800b3d736fc003c195687ce018bea4641310f63c25e575b0a",
-    "linkCount": 30,
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
+    "signature": "0896031558aa0a079ffbf7e4da7f14b51ece7e4e921f513dc7a79cc4b1a5b72f",
+    "linkCount": 31,
     "links": [
       {
         "title": "HAKEM / ANTRENÖR GİRİŞİ",
@@ -8164,6 +7743,16 @@
         "isPdf": false
       },
       {
+        "title": "2. Kademe Temel Antrenör Yetiştirme Kursu İstanbul’da Başladı Türkiye Golf Federasyonu’nun 2026 yılı faaliyet programında yer alan 2. Kademe Temel Antrenör Yeti",
+        "detailUrl": "https://www.tgf.org.tr/tr/haber/2-kademe-temel-antrenor-yetistirme-kursu-istanbul’da-basladi",
+        "isPdf": false
+      },
+      {
+        "title": "2027 Yılı Ödemeleri",
+        "detailUrl": "https://www.tgf.org.tr/upload/2027-yili-ucretler-yazisi_8be356_duyuru.pdf",
+        "isPdf": true
+      },
+      {
         "title": "TGF Aday Hakem Sınavı Katılımcı Listesi",
         "detailUrl": "https://www.tgf.org.tr/upload/27-aralik-aday-hakem-sinavi-katilimci-listesi_9c132d_duyuru.pdf",
         "isPdf": true
@@ -8181,11 +7770,6 @@
       {
         "title": "TGF Aday Hakem Sınav Duyurusu",
         "detailUrl": "https://www.tgf.org.tr/upload/aday-hakem-sinav-duyurusu_3cfc8e_duyuru.pdf",
-        "isPdf": true
-      },
-      {
-        "title": "TGF Hakemlik Terfi Sınav Duyurusu",
-        "detailUrl": "https://www.tgf.org.tr/upload/hakemlik-terfi-sinav-duyurusu_c827b2_duyuru.pdf",
         "isPdf": true
       },
       {
@@ -8226,7 +7810,7 @@
     ]
   },
   "hokey:program:https://www.turkhokey.gov.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "27100570c34a8ce1bb1c686beedac7e093a95c3eedbb881ab83b620c98b02679",
     "linkCount": 10,
     "links": [
@@ -8283,7 +7867,7 @@
     ]
   },
   "gosbf:program:https://www.gosbf.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "a06d952d711f118c932f532fac29b6465334d0520711b205ccc57114dade2e5b",
     "linkCount": 29,
     "links": [
@@ -8435,7 +8019,7 @@
     ]
   },
   "motosiklet:program:https://www.tmf.org.tr/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "35c2532a8138c68ba9073e00394b9bdcf7768e6984f1974f766825fc889b373c",
     "linkCount": 16,
     "links": [
@@ -8522,7 +8106,7 @@
     ]
   },
   "tosfed:program:http://www.tosfed.org.tr/yaris-takvimleri/": {
-    "checkedAt": "2026-12-30T09:51:11.238983+00:00",
+    "checkedAt": "2027-01-01T13:51:50.915667+00:00",
     "signature": "52510c2564c45bf42c322957708001cb19d9cd4725e1014321241ebf72a8f520",
     "linkCount": 13,
     "links": [
